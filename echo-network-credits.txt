@@ -1,0 +1,2992 @@
+Recordings the echo network learned from
+
+Nullpoint removes echo with the help of a small network (echo_network.bin).
+It was trained on the recordings listed here. For the training they were cut,
+resampled and mixed. None of them is part of Nullpoint. The people named here
+don't endorse Nullpoint.
+
+Thank you to everyone who shares their voice and music this freely.
+
+
+SPEECH
+
+CSTR VCTK Corpus: English Multi-speaker Corpus for CSTR Voice Cloning Toolkit
+(version 0.92), by Junichi Yamagishi, Christophe Veaux and Kirsten MacDonald,
+University of Edinburgh, The Centre for Speech Technology Research, 2019.
+https://doi.org/10.7488/ds/2645
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+LibriTTS-R, by Yuma Koizumi, Heiga Zen, Shigeki Karita, Yifan Ding,
+Kohei Yatabe, Nobuyuki Morioka, Michiel Bacchiani, Yu Zhang, Wei Han and
+Ankur Bapna, 2023. A restored version of LibriTTS, made from LibriVox
+audiobooks.
+https://www.openslr.org/141/
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+
+
+MUSIC
+
+1,328 recordings by 258 artists from the Free Music Archive
+(https://freemusicarchive.org), collected in "FMA: A Dataset for Music
+Analysis" by Michaël Defferrard, Kirell Benzi, Pierre Vandergheynst and
+Xavier Bresson, ISMIR 2017 (https://arxiv.org/abs/1612.01840). Each one is
+listed with the licence its artist chose, and with its address where the
+collection has one.
+
+CC BY 1.0: https://creativecommons.org/licenses/by/1.0/
+CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+
+.zigo
+  aeromancias (CC BY 4.0)
+    http://freemusicarchive.org/music/zigo/Acrolitos/zigo_-_zigo_-_Acrolitos_-_02_aeromancias
+  coda red (CC BY 4.0)
+    http://freemusicarchive.org/music/zigo/Acrolitos/zigo_-_zigo_-_Acrolitos_-_05_coda_red
+  sensoI (CC BY 4.0)
+    http://freemusicarchive.org/music/zigo/Acrolitos/zigo_-_zigo_-_Acrolitos_-_01_sensoI
+  sensoII (CC BY 4.0)
+    http://freemusicarchive.org/music/zigo/Acrolitos/zigo_-_zigo_-_Acrolitos_-_04_sensoII
+  trodal (CC BY 4.0)
+    http://freemusicarchive.org/music/zigo/Acrolitos/zigo_-_zigo_-_Acrolitos_-_03_trodal
+
+Aesthetics Crew
+  Same Shit (CC BY 4.0)
+  This Way feat. Naughty Ray (Petenut Remix) (CC BY 4.0)
+
+Akris
+  Part of Me (CC BY 4.0)
+
+Albert Beger
+  Nigun (CC BY 3.0)
+    http://freemusicarchive.org/music/Albert_Beger/Peacemaker/Nigun
+
+Alex White
+  grinding pointless conversation (CC BY 4.0)
+
+Alexander Kläser
+  Happy Birthday (CC BY 3.0)
+    http://freemusicarchive.org/music/Alexander_Klser/The_New_Birthday_Song_Contest/Alexander_Klaeser_-_Happy_Birthday_2
+
+Andris Balins
+  10.19.74 (CC BY 4.0)
+
+Andy G. Cohen
+  Malachite (CC BY 4.0)
+    http://freemusicarchive.org/music/Andy_G_Cohen/Through_The_Lens/Andy_G_Cohen_-_Malachite
+  Trophy Endorphins (CC BY 4.0)
+    http://freemusicarchive.org/music/Andy_G_Cohen/Through_The_Lens/Andy_G_Cohen_-_Through_The_Lens_-_09_-_Trophy_Endorphins
+
+Anita
+  fa secco (CC BY 4.0)
+
+Antiguo Automata Mexicano
+  Chez Nobody (CC BY 4.0)
+  Co-Opt (CC BY 4.0)
+  Endtroduction and Interview (CC BY 4.0)
+  Kraut Slut aka Motorik Bitch aka DJ with Kids (CC BY 4.0)
+  Rother, Dinger You and Me (CC BY 4.0)
+  The Order (aam arkestra mix) (CC BY 4.0)
+
+Arek Gulbenkoglu
+  points 5 (CC BY 4.0)
+
+Aron Blue
+  Happy Birthday (CC BY 3.0)
+    http://freemusicarchive.org/music/Aron_Blue/The_New_Birthday_Song_Contest/01_Happy_Birthday_1536
+
+Ars Sonor
+  Alma (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/03_Alma
+  Alwfkrk (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/03_Alwfkrk
+  Awakening (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/07_Awakening_1626
+  Bufeten (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/05-Bufeten
+  Dfrmodea (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/02_Dfrmodea
+  Disintegration (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/01_Disintegration
+  Drottningholm (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/02-Drottningholm
+  Efterdyningen [feat. Mickaela Persson] (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/06-Efterdyningen_feat_Mickaela_Persson_1310
+  Entering the Hollow Body (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/02_Entering_the_Hollow_Body_1966
+  Erinran (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/11-Erinran
+  Eternal (Breaking Free Mix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Lucifer_Making_Peace_l1mbo_central/04-Eternal_Breaking_Free_Mix_2013-01-06
+  First Encounter (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/01_First_Encounter_1477
+  Fotografiska (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/07-Fotografiska
+  Ftrjrny (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/04_Ftrjrny
+  Haunting Memories (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/08_Haunting_Memories_1689
+  Her Presence is Strong Here... (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/03_Her_Presence_is_Strong_Here_1341
+  Hold My Hand (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/05_Hold_My_Hand
+  Hold My Hand (Release Mix by Meklabor) (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/08_Hold_My_Hand_Release_Mix_by_Meklabor
+  Hägerstensåsen (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/10-Hgerstenssen
+  Kallhäll (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/03-Kallhll
+  Larvae (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/06_Larvae_1904
+  Leaving This Godforsaken Place (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/09_Leaving_This_Godforsaken_Place_1488
+  Liselotte (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/09-Liselotte
+  Live at Galleri Bleue [17-09-2016] (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Live_at_Galleri_Bleue_17-09-2016/Live_at_Galleri_Bleue_17-09-2016
+  Lostfrevr (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/05_Lostfrevr
+  Making Peace (The Ninth Circle) (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Lucifer_Making_Peace_l1mbo_central/03-Making_Peace_The_Ninth_Circle_2012-12-30
+  Milking the Spider Queen (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/05_Milking_the_Spider_Queen_1026
+  Mot Göteborg (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/12-Mot_Gteborg
+  Nova Akropola (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/10_Nova_Akropola
+  Pianisten (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/04-Pianisten
+  Prcsse (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/09_Prcsse
+  På G (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/01-P_G
+  Rgrdlzz (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/01_Rgrdlzz
+  Rlxnt (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/07_Rlxnt
+  Saltsjöbaden [feat. Mats Lundell] (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Raoul_Wallenbergs_Underbara_Resa_Genom_Stockholm/08-Saltsjbaden_feat_Mats_Lundell
+  Saturn (Lessons Learnt) (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Lucifer_Making_Peace_l1mbo_central/02-Saturn_Lessons_Learnt_2012-06-15
+  Someohn (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/06_Someohn
+  The Morning Star (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/Lucifer_Making_Peace_l1mbo_central/01-The_Morning_Star_2012-12-29
+  The Saints (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/06_The_Saints
+  The Saints (New Flesh Mix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/04_The_Saints_New_Flesh_Mix
+  The Saints (Oil Mix by Meklabor) (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/09_The_Saints_Oil_Mix_by_Meklabor
+  The Shed (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/02_The_Shed
+  The Unborn (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Unborn/04_The_Unborn_1674
+  Unification (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/124C_41/07_Unification
+  Waitng (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor/The_Second_Circle_Epilogue/08_Waitng
+
+Ars Sonor & Sean Derrick Cooper Marquardt
+  One Day, We Will Awake 153 Light Years Away (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor__Sean_Derrick_Cooper_Marquardt/The_Extraterrestial_Being_Living_a_Human_Experience/04-One_Day_We_Will_Awake_153_Light_Years_Away
+  Recollection of Foregone Transcendence (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor__Sean_Derrick_Cooper_Marquardt/The_Extraterrestial_Being_Living_a_Human_Experience/02-Recollection_of_Foregone_Transcendence
+  The Tides of Time (Bereft of the Perdition) (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor__Sean_Derrick_Cooper_Marquardt/The_Extraterrestial_Being_Living_a_Human_Experience/01-The_Tides_of_Time_Bereft_of_the_Perdition
+  Travelling between the Ancient Empires (CC BY 4.0)
+    http://freemusicarchive.org/music/Ars_Sonor__Sean_Derrick_Cooper_Marquardt/The_Extraterrestial_Being_Living_a_Human_Experience/03-Travelling_between_the_Ancient_Empires
+
+Arthur's Landing
+  Hey There's A Letter For You (CC BY 4.0)
+
+Asian Women on the Telephone
+  ^l060Bb-TEP-OraH9lH (CC BY 4.0)
+  Bce kak ODuH (CC BY 4.0)
+  Hac 04eHb MHoro (CC BY 4.0)
+
+Audio K
+  Blinkity Blank (CC BY 3.0)
+    http://freemusicarchive.org/music/Audio_K/In_My_House/Blinkity_Blank
+  Finalmente (CC BY 4.0)
+
+Azoora
+  Sleep on the way (CC BY 3.0)
+    http://freemusicarchive.org/music/Azoora/FrostWire_Creative_Commons_Mixtape_3_Side_A/Azoora__Sleep_on_the_Way__A_Thousand_Ways_EP__FROSTCLICK_FROSTWIRE_MIXTAPE_VOL_3
+
+Ben Townsend
+  XI (CC BY 4.0)
+    http://freemusicarchive.org/music/Ben_Townsend/I-XVIII/Ben_Townsend_-_XI_-_01_XI_1371
+
+Benny Golbin
+  Blues for Oliver (CC BY 4.0)
+
+Biamby
+  Super (CC BY 4.0)
+
+Bits
+  The darkness Within (CC BY 4.0)
+
+bjorkstrand
+  mambo parallaxis (CC BY 4.0)
+
+Bob Barta
+  An Alternative Birthday Song (CC BY 3.0)
+    http://freemusicarchive.org/music/Bob_Barta/The_New_Birthday_Song_Contest/An_Alternative_Birthday_Song
+
+Brett Hool
+  VI (CC BY 4.0)
+    http://freemusicarchive.org/music/Brett_Hool/I-XVIII/Brett_Hool_-_VI_-_01_VI_1713
+
+BrokeMC
+  Happy Birthday, It's Your Day! (CC BY 3.0)
+    http://freemusicarchive.org/music/BrokeMC/The_New_Birthday_Song_Contest/Happy_birthday_its_your_day
+
+Bruce Gremo
+  Cilian Developements (CC BY 4.0)
+
+Bryan Mathys
+  Daydreaming of The South (CC BY 4.0)
+    http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart/Bryan_Mathys_-_Wild_Heart_-_01_Daydreaming_of_The_South
+  Hard Miles (CC BY 4.0)
+    http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart/Bryan_Mathys_-_Wild_Heart_-_02_Hard_Miles
+  It's Not Hard to Get Lost (CC BY 4.0)
+    http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart/Bryan_Mathys_-_Wild_Heart_-_03_Its_Not_Hard_to_Get_Lost
+  Wild Heart (CC BY 4.0)
+    http://freemusicarchive.org/music/Bryan_Mathys/Wild_Heart/Bryan_Mathys_-_Wild_Heart_-_04_Wild_Heart
+
+C. Scott
+  Afrikaans (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_02_Afrikaans1
+  Belview (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_06_Belview1
+  Catch Feelings (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_11_Catch_Feelings1
+  Determinate (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_04_Determinate1
+  Don't Crush That Dwarf (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_12_Dont_Crush_That_Dwarf1
+  Enjoyable to Know (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_15_Enjoyable_to_Know1
+  Flagstaff (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_16_Flagstaff1
+  Humphrey (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_07_Humphrey1
+  Hurdy Gurdy (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_05_Hurdy_Gurdy1
+  Kenan Thompson (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_09_Kenan_Thompson1
+  Knuckle Up (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_13_Knuckle_Up1
+  Power Glove (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_01_Power_Glove1
+  Round it Goes (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_08_Round_it_Goes1
+  Stage Theory (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_10_Stage_Theory1
+  Start to Finish (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_03_Start_to_Finish1
+  Steak Fingers (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_17_Steak_Fingers1
+  Zuegma (CC BY 3.0)
+    http://freemusicarchive.org/music/C_Scott/Stage_Theory_Beats_vol_3/CScott_-_Stage_Theory_Beats_vol_3_-_14_Zuegma1
+
+Caston Deluca
+  Happy Birthday! (CC BY 3.0)
+    http://freemusicarchive.org/music/Caston_Deluca/The_New_Birthday_Song_Contest/Happy_Birthday_1774
+
+Chalk Dinosaur
+  Air Around Us (CC BY 4.0)
+    http://freemusicarchive.org/music/Chalk_Dinosaur/FrostClick_FrostWire_Creative_Commons_Mixtape_Vol_5_/11_Chalk_Dinosaur_Air_Around_Us_Flow_State_FROSTCLICK_FROSTWIRE_CREATIVE_COMMONS_MIXTAPE_VOL_5
+
+Chamomile
+  Alcohol (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Alcohol_1224
+  Astrosmash (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Astrosmash_1257
+  Bornpilot (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Bornpilot_1055
+  Dreary Dream (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Kingston/Dreary_Dream_1712
+  Drunk (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Drunk_1901
+  Glowing Eyes (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Glowing_Eyes_1286
+  Headless Dolls (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Headless_Dolls
+  Marionette (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Marionette_1136
+  Monkey Paw (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Kingston/Monkey_Paw_1043
+  Monkey Paw (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Monkey_Paw_1751
+  Murmur (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Kingston/Murmur_1832
+  Nightengale (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Nightengale_1970
+  Star Gazing (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Kingston/Star_Gazing
+  Stargazing (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Stargazing_1590
+  Suicidal Sunflower (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Suicidal_Sunflower
+  Sungazing (CC BY 3.0)
+    http://freemusicarchive.org/music/Chamomile/Live_in_Matts_Garage_July_7th_2005/Sungazing_1171
+
+Charles Péguri
+  Piétro (CC BY 4.0)
+
+Charlie Burgess
+  The Great Big Ice Cream Sundae From Outer Space (CC0 1.0)
+    http://freemusicarchive.org/music/Charlie_Burgess/Party_in_Space/kzz007_-_04_-_charlie_burgess_-_the_great_big_ice_cream_sundae
+
+Chris Moore
+  Askin for the World (CC BY 4.0)
+  Fast Fight (CC BY 4.0)
+  Home From War (CC BY 4.0)
+  Live on WFMU 9/22/08 (CC BY 4.0)
+  New and Cruel (CC BY 4.0)
+  Prescription Book (CC BY 4.0)
+  Verified (CC BY 4.0)
+
+Chris Zabriskie
+  Air Hockey Saloon (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Vendaface/05_-_Air_Hockey_Saloon
+  Androids Always Escape (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/I_Am_a_Man_Who_Will_Fight_for_Your_Honor/Androids_Always_Escape
+  Brethren, Arise (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/The_Dark_Glow_of_the_Mountains/02_-_Brethren_Arise_1632
+  Candlepower (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Divider/02_-_Candlepower
+  CGI Snake (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Divider/03_-_CGI_Snake
+  Divider (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Divider/06_-_Divider
+  Fly Inverted Past a Jenny (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Stunt_Island/Chris_Zabriskie_-_03_-_Fly_Inverted_Past_a_Jenny
+  Heliograph (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Divider/01_-_Heliograph
+  I Am a Man Who Will Fight for Your Honor (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/I_Am_a_Man_Who_Will_Fight_for_Your_Honor/I_Am_a_Man_Who_Will_Fight_for_Your_Honor
+  I Am Running a Marathon with Thousands of Other Highly Qualified People Who Are All Trying to Defeat Me (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/I_Am_a_Man_Who_Will_Fight_for_Your_Honor/I_Am_Running_a_Marathon_with_Thousands_of_Other_Highly_Qualified_People_Who_Are_All_Trying_to_Defeat_Me
+  I Am Running Down the Long Hallway of Viewmont Elementary (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/I_Am_a_Man_Who_Will_Fight_for_Your_Honor/I_Am_Running_Down_the_Long_Hallway_of_Viewmont_Elementary
+  I Am Running with Temporary Success from a Monstrous Vacuum in Pursuit (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/I_Am_a_Man_Who_Will_Fight_for_Your_Honor/I_Am_Running_with_Temporary_Success_from_a_Monstrous_Vacuum_in_Pursuit
+  I Need to Start Writing Things Down (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/The_Dark_Glow_of_the_Mountains/03_-_I_Need_to_Start_Writing_Things_Down_1333
+  Land on the Golden Gate (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Stunt_Island/Chris_Zabriskie_-_02_-_Land_on_the_Golden_Gate
+  Laserdisc (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/I_Am_a_Man_Who_Will_Fight_for_Your_Honor/Laserdisc
+  Mario Bava Sleeps In a Little Later Than He Expected To (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Vendaface/02_-_Mario_Bava_Sleeps_In_a_Little_Later_Than_He_Expected_To
+  Oxygen Garden (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Divider/05_-_Oxygen_Garden
+  Pick Up a Convict on Alcatraz (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Stunt_Island/Chris_Zabriskie_-_04_-_Pick_Up_a_Convict_on_Alcatraz
+  Prelude No. 1 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/01_-_Prelude_No_1
+  Prelude No. 10 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/10_-_Prelude_No_10
+  Prelude No. 11 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/11_-_Prelude_No_11
+  Prelude No. 12 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/12_-_Prelude_No_12
+  Prelude No. 13 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/13_-_Prelude_No_13
+  Prelude No. 14 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/14_-_Prelude_No_14
+  Prelude No. 15 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/15_-_Prelude_No_15
+  Prelude No. 16 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/16_-_Prelude_No_16
+  Prelude No. 17 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/17_-_Prelude_No_17
+  Prelude No. 18 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/18_-_Prelude_No_18
+  Prelude No. 19 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/19_-_Prelude_No_19
+  Prelude No. 2 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/02_-_Prelude_No_2
+  Prelude No. 20 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/20_-_Prelude_No_20
+  Prelude No. 21 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/21_-_Prelude_No_21
+  Prelude No. 22 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/22_-_Prelude_No_22
+  Prelude No. 23 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/23_-_Prelude_No_23
+  Prelude No. 3 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/03_-_Prelude_No_3
+  Prelude No. 4 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/04_-_Prelude_No_4
+  Prelude No. 5 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/05_-_Prelude_No_5
+  Prelude No. 6 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/06_-_Prelude_No_6
+  Prelude No. 7 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/07_-_Prelude_No_7
+  Prelude No. 8 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/08_-_Prelude_No_8
+  Prelude No. 9 (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Preludes/09_-_Prelude_No_9
+  Take Off and Shoot a Zero (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Stunt_Island/Chris_Zabriskie_-_01_-_Take_Off_and_Shoot_a_Zero
+  The Dark Glow of the Mountains (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/The_Dark_Glow_of_the_Mountains/01_-_The_Dark_Glow_of_the_Mountains_1527
+  The House Glows (With Almost No Help) (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/The_Dark_Glow_of_the_Mountains/04_-_The_House_Glows_With_Almost_No_Help_1507
+  The Life and Death of a Certain K. Zabriskie, Patriarch (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Vendaface/04_-_The_Life_and_Death_of_a_Certain_K_Zabriskie_Patriarch
+  The Sun Is Scheduled to Come Out Tomorrow (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/I_Am_a_Man_Who_Will_Fight_for_Your_Honor/The_Sun_Is_Schedule_to_Come_Out_Tomorrow
+  The Theatrical Poster for Poltergeist III (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Vendaface/01_-_The_Theatrical_Poster_for_Poltergeist_III
+  There Are Many Different Kinds of Love (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Vendaface/03_-_There_Are_Many_Different_Kinds_of_Love
+  We Always Thought the Future Would Be Kind of Fun (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/The_Dark_Glow_of_the_Mountains/05_-_We_Always_Thought_the_Future_Would_Be_Kind_of_Fun_1693
+  Wonder Cycle (CC BY 4.0)
+    http://freemusicarchive.org/music/Chris_Zabriskie/Divider/04_-_Wonder_Cycle
+
+Christian Marclay / Reinier van Houdt plus MAZE
+  SHUFFLE (CC BY 4.0)
+
+Cian
+  Quantuum II: Diagrama de Feynman (CC BY 4.0)
+
+Clide Holcombe
+  XIV (CC BY 4.0)
+    http://freemusicarchive.org/music/Clide_Holcombe/I-XVIII/Clide_Holcombe_-_XIV_-_01_XIV_1645
+
+Cosmic Analog Ensemble
+  (Interlude) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_16_Interlude
+  (Interlude) (Pt. ii) (Side D) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_27_Interlude_Pt_ii_Side_D
+  A Strange Curve (Side C) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_21_A_Strange_Curve_Side_C
+  A Street Legacy (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_13_A_Street_Legacy
+  Aluminium Cedar (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_15_Aluminium_Cedar
+  Astronauts On Earth (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_06_Astronauts_On_Earth
+  Autoguano (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_20_Autoguano
+  Combat Music (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_22_Combat_Music
+  Cosmic Gangsta (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_29_Cosmic_Gangsta
+  Day Moves (Side B) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_11_Day_Moves_Side_B
+  Deltas For Corridors (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_08_Deltas_For_Corridors
+  Flight Of Stairs (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_19_Flight_Of_Stairs
+  Frontiers Music (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_10_Frontiers_Music
+  In Matacumbo (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_18_In_Matacumbo
+  Intersecting Lines (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_25_Intersecting_Lines
+  Intro (Side A) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_01_Intro_Side_A
+  Mapping Emptiness (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_34_Mapping_Emptiness
+  Melting Angles (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_28_Melting_Angles
+  Naked Street (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_32_Naked_Street
+  New City Ants (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_17_New_City_Ants
+  New Hamra (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_05_New_Hamra
+  Night Moves (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_03_Night_Moves
+  No Map Territories (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_04_No_Map_Territories
+  Outerwaves (Pt. i) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_24_Outerwaves_Pt_i
+  Outerwaves (Pt. ii) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_26_Outerwaves_Pt_ii
+  Pelican Down (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_23_Pelican_Down
+  Positive Space (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_07_Positive_Space
+  Reverse Countdown (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_09_Reverse_Countdown
+  Some Things Happen (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_02_Some_Things_Happen
+  Somehows And Somewhats (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_12_Somehows_And_Somewhats
+  Urban Tropic (Pt. i) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_14_Urban_Tropic_Pt_i
+  Urban Tropic (Pt. ii) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_31_Urban_Tropic_Pt_ii
+  Urban Tropic (Pt. iii) (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_33_Urban_Tropic_Pt_iii
+  Vertical Skyline (CC BY 4.0)
+    http://freemusicarchive.org/music/Cosmic_Analog_Ensemble/Deltas_of_Matacumbo/Cosmic_Analog_Ensemble_-_-Deltas_Of_Matacumbo-_-_30_Vertical_Skyline
+
+Creo
+  Dimension (CC BY 4.0)
+    http://freemusicarchive.org/music/Creo/Dimension/Dimension
+
+CTV.
+  01/17/2008 (CC BY 4.0)
+  civil union (CC BY 4.0)
+  meditation song two (CC BY 4.0)
+  popsicles (CC BY 4.0)
+  truffles (martha stewart) (CC BY 4.0)
+
+CXLVIII
+  thirtyone (CC BY 4.0)
+    http://freemusicarchive.org/music/CXLVIII/CXLVIII_EP/CXLVIII__04__thirtyone
+
+Cyrus
+  Freedom (CC BY 4.0)
+    http://freemusicarchive.org/music/Cyrus/Beginning_EP/Freedom
+  Mirror Lake (CC BY 4.0)
+    http://freemusicarchive.org/music/Cyrus/Beginning_EP/Mirror_Lake
+  Pneuma (CC BY 4.0)
+    http://freemusicarchive.org/music/Cyrus/Beginning_EP/Pneuma_1390
+  Selah (CC BY 4.0)
+    http://freemusicarchive.org/music/Cyrus/Beginning_EP/Selah
+  Step (CC BY 4.0)
+    http://freemusicarchive.org/music/Cyrus/Beginning_EP/Step
+
+Dan Cantrell
+  2 (CC BY 4.0)
+    http://freemusicarchive.org/music/Dan_Cantrell/2-10/Dan_Cantrell_-_2_-_01_2_1734
+
+Daniel Fabricant
+  XIII (CC BY 4.0)
+    http://freemusicarchive.org/music/Daniel_Fabricant/I-XVIII/Daniel_Fabricant_-_XIII_-_01_XIII_1701
+
+Dave Menzo (CloudMagic)
+  The First Noel (CC BY 3.0)
+    http://freemusicarchive.org/music/Dave_Menzo_CloudMagic/En_attendant_Noel/01_-_CloudMagic_-_The_First_Noel_CC-BY
+
+David Mumford
+  Ball And Chain (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Night_Moves/David_Mumford_-_Ball_And_Chain
+  Bonfire Music (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_12_Bonfire_Music
+  Hannahlove (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_13_Hannahlove
+  Light On In My Heart (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_04_Light_On_In_My_Heart
+  Lover (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_01_Lover
+  Meet Me In The Morning (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_14_Meet_Me_In_The_Morning
+  Mockingbird (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_03_Mockingbird
+  Night Without Sleep (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_07_Night_Without_Sleep
+  Singing In The Rain (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_06_Singing_In_The_Rain
+  The Path (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_09_The_Path
+  The Shelby Blues (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Night_Moves/David_Mumford_-_The_Shelby_Blues
+  The Wilderness / Ghosts (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_08_The_Wilderness_-_Ghosts
+  Twinkle Twinkle (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_11_Twinkle_Twinkle
+  Walking In The Country (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_02_Walking_In_The_Country
+  Wayfaring Stranger (CC BY 4.0)
+    http://freemusicarchive.org/music/David_Mumford/Bonfire_Music/David_Mumford_-_Bonfire_Music_-_05_Wayfaring_Stranger
+
+Deemed Unsuitable
+  Thanks For The Memories (CC BY 4.0)
+    http://freemusicarchive.org/music/Deemed_Unsuitable/Thanks_For_The_Memories/Deemed_Unsuitable_-_01_-_Thanks_For_The_Memories
+
+Default Jamerson
+  Higher Dimensional Space (CC BY 4.0)
+
+DEREK PIOTR
+  Behavior state (CC BY 3.0)
+    http://freemusicarchive.org/music/DEREK_PIOTR/Behaviour_state/02-DEREK_PIOTR-Behaviour_state
+  Behaviour Strategy (CC BY 3.0)
+    http://freemusicarchive.org/music/DEREK_PIOTR/Behaviour_state/04-DEREK_PIOTR-Behaviour_strategy
+  Behaviour Stutter (CC BY 3.0)
+    http://freemusicarchive.org/music/DEREK_PIOTR/Behaviour_state/06-DEREK_PIOTR-Behaviour_stutter
+  St. Behaviour (CC BY 3.0)
+    http://freemusicarchive.org/music/DEREK_PIOTR/Behaviour_state/08-DEREK_PIOTR-St_Behaviour
+
+Dexter Dine
+  XVIII (CC BY 4.0)
+    http://freemusicarchive.org/music/Dexter_Dine/I-XVIII/Dexter_Dine_-_XVIII_-_01_XVIII_1592
+
+Did You Just Hex Me?
+  A Lady In Red With A Plan To Steal (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_04_A_Lady_In_Red_With_A_Plan_To_Steal
+  And Return To Me (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_12_And_Return_To_Me
+  At The Derry International Circus (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_09_At_The_Derry_International_Circus
+  Free Your Ghost (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_11_Free_Your_Ghost
+  I Claimed (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_07_I_Claimed
+  If I Do That I'll Fall Down (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_06_If_I_Do_That_Ill_Fall_Down
+  In A Graveyard On Halloween Night (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_02_In_A_Graveyard_On_Halloween_Night
+  My Dear, Lillium (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_13_My_Dear_Lillium
+  Say You Love Me (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_01_Say_You_Love_Me
+  She Called Herself (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_03_She_Called_Herself
+  These Aren't The Droids You're Looking For (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_08_These_Arent_The_Droids_Youre_Looking_For
+  You Bet Your Fern (CC BY 3.0)
+    http://freemusicarchive.org/music/Did_You_Just_Hex_Me/Did_You_Just_Hex_Me/Baconsmash_Records_-_Did_You_Just_Hex_Me-_-_10_You_Bet_Your_Fern
+
+Dima Murrath, viola; Vincent Planes, piano
+  Antonín Dvorják: Sonatina for violin and piano in G Major, Op. 100 (arr. for viola) (CC BY 4.0)
+
+Dina Maccabee
+  I (CC BY 4.0)
+    http://freemusicarchive.org/music/Dina_Maccabee/I-XVIII/Dina_Maccabee_-_I_-_01_I_1732
+
+DJ Dougernaut
+  Life is Too Dark to Laugh So Hard (CC BY 4.0)
+    http://freemusicarchive.org/music/DJ_Dougernaut/DJ_Dougernaut_Singles/Life_is_Too_Dark_to_Laugh_So_Hard
+
+Dntel
+  U.S. GIRLS's Island Song remix by DNTEL (CC BY 4.0)
+
+Doctor Turtle
+  Which That Is This? (CC BY 4.0)
+    http://freemusicarchive.org/music/Doctor_Turtle/Jonahs_Message_for_New_York/Which_That_Is_This
+
+Doug Woof
+  XVI (CC BY 4.0)
+    http://freemusicarchive.org/music/Doug_Woof/I-XVIII/Stuart_Bogie_-_XVI_-_01_XVI_1190
+
+Drums Like Machine Guns
+  2 Soon (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/2_Soon
+  Anais Ruler of the Galaxy (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Anais_Ruler_of_the_Galaxy
+  Best Summer Ever (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Best_Summer_Ever
+  Big Titties and Bellies (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Big_Titties_and_Bellies
+  Black Sabbath Cover (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Black_Sabbath_Cover
+  Brains and Shit Everywhere (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Brains_and_Shit_Everywhere
+  Create Your Own Song (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Create_Your_Own_Song
+  Do You Like (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Do_You_Like
+  Don't Sass Me Boy (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Dont_Sass_Me_Boy
+  Flappy Action Packers (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Flappy_Action_Packers
+  Frontal Lobe Rock (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Frontal_Lobe_Rock
+  Get Radical (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Get_Radical
+  Kill All The Humans (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Kill_All_The_Humans
+  Kizzy (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Kizzy
+  Laid Off (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Laid_Off
+  Maya (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Maya
+  Olneyville Voodoo (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Olneyville_Voodoo
+  Pool Full of Stuffed Animals (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Pool_Full_of_Stuffed_Animals
+  Popeyes Has No Napkins (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Popeyes_Has_No_Napkins
+  Price Right (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Price_Right
+  Song (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Song
+  Song in a Can (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Song_in_a_Can
+  Special Place In Hell (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Best_Summer_Ever_1001/Special_Place_In_Hell
+  Summer Vacation (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Summer_Vacation
+  Swimming in April (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Swimming_in_April
+  Tainted Juice (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Tainted_Juice
+  Too Soon (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Too_Soon
+  Unwrap a Smile (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/Your_Word_is_Your_Wand/Unwrap_a_Smile
+  Yah Yah (CC BY 3.0)
+    http://freemusicarchive.org/music/Drums_Like_Machine_Guns/My_Tail_is_the_Fuse_to_the_Burning_Anus/Yah_Yah
+
+DUB DEPT
+  Вон (Out) (CC BY 4.0)
+    http://freemusicarchive.org/music/DUB_DEPT/none_given_2351/DUB_DEPT_-__Cocaphoine_-_01__Out
+  Кокафоин (Cocaphoine) (CC BY 4.0)
+    http://freemusicarchive.org/music/DUB_DEPT/none_given_2351/DUB_DEPT_-__Cocaphoine_-_03__Cocaphoine
+  Осень В Сапогах Венеры (Autumn In Venus' Boots) (CC BY 4.0)
+    http://freemusicarchive.org/music/DUB_DEPT/none_given_2351/DUB_DEPT_-__Cocaphoine_-_02_____Autumn_In_Venus_Boots
+
+EAT!
+  (I Wanna) Wanda Sykes You, Bitch (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/I_Wanna_Wanda_Sykes_You_Bitch_1730
+  Autumns Eve (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/Autumns_Eve_1491
+  Autumns Eve (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/Autumns_Eve_1939
+  Baby in a Dumpster (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Baby_in_a_Dumpster
+  Baby in a Trash Can (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Baby_in_a_Trash_Can
+  Beeve and Steve (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Beeve_and_Steve
+  Bizzle Fo Rizzle (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Bizzle_Fo_Rizzle
+  Down in Moon of Goat (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Down_in_Moon_of_Goat
+  Dr. Vagistar Galactaballs (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Dr_Vagistar_Galactaballs
+  Father and Son (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/Father_and_Son_1695
+  Father and Son (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/Father_and_Son_1598
+  Freaky Snake Hole (Secret Song) (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Freaky_Snake_Hole_Secret_Song
+  Fuck theres a Truck (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Fuck_theres_a_Truck
+  In the Forrest (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/In_the_Forrest_1950
+  In the Forrest (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/In_the_Forrest_1822
+  Jungle Jim (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Jungle_Jim
+  Piercing Guitar Solo (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/Piercing_Guitar_Solo_1877
+  Piercing Guitar Solo (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/Piercing_Guitar_Solo_1503
+  Puppy and Kitty Stuck in a Tornado (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/Puppy_and_Kitty_Stuck_in_a_Tornado_1220
+  Puppy and Kitty Stuck in a Tornado (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/Puppy_and_Kitty_Stuck_in_a_Tornado_1989
+  Shake Yer Cheesecake (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Shake_Yer_Cheesecake
+  Stumbles the Retard (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Stumbles_the_Retard
+  There's a Magic Pinataville (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/Theres_a_Magic_Pinataville
+  This is Love (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/A_Pound_Of_Ham/This_is_Love
+  Touch a Clown in the Frightness (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/Touch_a_Clown_in_the_Frightness_1215
+  Touch a Clown in the Frightness (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/Touch_a_Clown_in_the_Frightness_1905
+  Ultra Duck (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/Ultra_Duck_1123
+  Ultra Duck (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/Ultra_Duck_1865
+  Universal Utensil (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/20090328184759045/Universal_Utensil_1038
+  Universal Utensil (CC BY 3.0)
+    http://freemusicarchive.org/music/EAT/Naked_Japanese_Boys/Universal_Utensil_1523
+
+EeL
+  a chave (filter house mix by sandou) (CC BY 4.0)
+
+Eko Eko Azarak
+  Winter Pairs Live (CC BY 4.0)
+
+Elliott Sharp
+  calling (excerpt) (CC BY 4.0)
+  SyndaKit (CC BY 4.0)
+  The Boreal (CC BY 4.0)
+  Velocity of Hue - Euwrecka (CC BY 4.0)
+
+Elliott Sharp/Jack Womack
+  Fun City Days (Binibon Overture) (CC BY 4.0)
+
+Emin Efendi
+  Hale Makame (CC BY 4.0)
+
+ENDRUDARK
+  Dreams (CC BY 3.0)
+    http://freemusicarchive.org/music/ENDRUDARK/Dreams/01_-_Dreams
+  Nigtht_City (CC BY 3.0)
+    http://freemusicarchive.org/music/ENDRUDARK/Dreams/02_-_Night_City
+  Sustem 240 (CC BY 3.0)
+    http://freemusicarchive.org/music/ENDRUDARK/Dreams/04_-_Sustem_240
+  Time Up (CC BY 3.0)
+    http://freemusicarchive.org/music/ENDRUDARK/Dreams/03_-_Time_Up
+
+Ennio the Little Brother
+  Spanish Moss (Instrumental) (CC BY 4.0)
+    http://freemusicarchive.org/music/20161217171723939/20161217171613586/Spanish_Moss_Instrumental_MASTER_2
+
+epsilon not
+  delete_me (CC BY 4.0)
+    http://freemusicarchive.org/music/Epsilon_Not/dayvision/04_delete_me
+  keep the money (CC BY 4.0)
+    http://freemusicarchive.org/music/Epsilon_Not/dayvision/03_keep_the_money
+  other side of the wave (CC BY 4.0)
+    http://freemusicarchive.org/music/Epsilon_Not/dayvision/01_other_side_of_the_wave
+  shmoove (CC BY 4.0)
+    http://freemusicarchive.org/music/Epsilon_Not/dayvision/02_shmoove
+  space funk systems 199X (CC BY 4.0)
+    http://freemusicarchive.org/music/Epsilon_Not/dayvision/05_space_funk_systems_199X
+
+Ergo Phizmiz
+  Busby Berkeley (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/01_Busby-Berkeley
+  Celia (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/09_Celia
+  Food and War (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/02_Food-and-War
+  John the Baby (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/03_John-the-Baby
+  Mandrill (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/08_Mandrill
+  Monkeystage (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/06_Monkeystage
+  Music For an Underground Circu (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/05_Music-for-an-Underground-Circus
+  Nicolas Cage (CC BY 4.0)
+  On My Mind (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/04_On-My-Mind
+  Something Dirty (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/07_Something-Dirty
+  The Sandman (CC BY 3.0)
+    http://freemusicarchive.org/music/Ergo_Phizmiz/Live_in_Warsaw/10_The-Sandman
+
+Eric Klein
+  IV (CC BY 4.0)
+    http://freemusicarchive.org/music/Eric_Klein/I-XVIII/Eric_Klein_-_IV_-_01_IV_1139
+
+Eric Kuhn
+  XV (CC BY 4.0)
+    http://freemusicarchive.org/music/Eric_Kuhn/I-XVIII/Eric_Kuhn_-_XV_-_01_XV_1491
+
+Erica Fink
+  X (CC BY 4.0)
+    http://freemusicarchive.org/music/Erica_Fink/I-XVIII/Erica_Fink_-_X_-_01_X_1576
+
+EX LUNA
+  Yo, I Got Some Funky Taste (Project LAFAYETTE) (CC BY 4.0)
+
+Fabian Measures
+  Dimension Dash (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Singles_Album/Dimension_Dash
+  Fykr Caverns (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Singles_Album/Fykr_Caverns
+  Hanami (花見) (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Hanami/Hanami_
+  Hanami Matsuri (花見祭り) (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Hanami/Hanami_Matsuri_
+  Higekitekina (悲劇的な) (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music/Higekitekina_
+  LifeCycle (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Hanami/LifeCycle
+  Melody of The Strings (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music/Melody_of_The_Strings_1538
+  Subtle Library (CC BY 4.0)
+    http://freemusicarchive.org/music/Fabian_Measures/Emotion_Music/Subtle_Library
+
+Ffehro
+  students on fire in the capital (CC BY 4.0)
+
+Food For Animals
+  Summer Jam (radio edit) (CC BY 4.0)
+
+Francisco López / Reinier van Houdt
+  Untitled #275 part two (CC BY 4.0)
+
+GDFX
+  42012 (II) (CC BY 4.0)
+  Choose yr Emanation (CC BY 4.0)
+  If u Like the Tao u Sound (CC BY 4.0)
+  Wynd in my Hair (CC BY 4.0)
+
+Georgian State Folk Song and Dance Ensemble
+  Chakrulo (CC BY 4.0)
+
+Giovanni Vicari
+  Occhi di Bambola (CC BY 4.0)
+
+Greg Atkinson
+  Meadow Siren (CC BY 4.0)
+    http://freemusicarchive.org/music/Greg_Atkinson/Meadows_and_Fords/Meadow_Siren
+
+Gumbel
+  A Night to Kill and Die (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/11_-_A_Night_to_Kill_and_Die
+  Apocalypse Please! (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/14_-_Apocalypse_Please
+  Close Your Eyes and Dream (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/09_-_Close_Your_Eyes_and_Dream
+  Colorear el vacío (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/12_-_Colorear_el_vaco
+  Dying Paradise (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/05_-_Dying_Paradise
+  Dysfunctional Places (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/03_-_Dysfunctional_Places
+  Happy for a While (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/08_-_Happy_for_a_While
+  Mi nombre es amor (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/13_-_Mi_nombre_es_amor
+  Monotonía (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/02_-_Monotona
+  Pretty Kitty Jeanie (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/01_-_Pretty_Kitty_Jeanie
+  Schizofrenico, Day 99 (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/06_-_Schizofrenico_Day_99
+  Todas las promesas (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/07_-_Todas_las_promesas
+  Voluntarioso (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/10_-_Voluntarioso
+  Wrong Dreams (CC BY 4.0)
+    http://freemusicarchive.org/music/Gumbel/A_Dying_Paradise_1250/04_-_Wrong_Dreams
+
+Harvard
+  53rd & 3rd (CC BY 4.0)
+
+Henry Homesweet
+  Okiirobo Navigation System (CC BY 2.0)
+    http://freemusicarchive.org/music/Henry_Homesweet/Collected_Songs/henry_homesweet_-_okiirobo_navigation_system_1959
+  Until I Sleep (CC BY 2.0)
+    http://freemusicarchive.org/music/Henry_Homesweet/Collected_Songs/henry_homesweet_-_untill_i_sleep
+
+Hot Buns and Tea
+  Botum O Da Poo (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Botum_O_Da_Poo
+  Cosmic Of Sorts (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Cosmic_Of_Sorts
+  Holy Mother Fuck (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Holy_Mother_Fuck
+  Nannypants (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Nannypants
+  Not an Island (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Not_an_Island
+  Pink Ink (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Pink_Ink
+  Smocrack (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Smocrack
+  Tinkle Girl (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Tinkle_Girl
+  Touch My Ass If You Wanna (CC BY 3.0)
+    http://freemusicarchive.org/music/Hot_Buns_and_Tea/Poke_It/Touch_My_Ass_If_You_Wanna
+
+Hyson
+  Whispers (CC BY 4.0)
+    http://freemusicarchive.org/music/Hyson/Soundtrack_for_the_Weary_Vol_I/Hyson_-_Whispers
+
+Ian Alex Mac
+  Bernard FINAL (CC BY 4.0)
+    http://freemusicarchive.org/music/Ian_Alex_Mac/Cues/Bernard_FINAL
+
+Ilya Monosov
+  Music For My Empty Room (CC BY 4.0)
+
+Invisible Conga People
+  Live @ ISSUE 02/27/09 (CC BY 4.0)
+
+Irene Sazer
+  4 (CC BY 4.0)
+    http://freemusicarchive.org/music/Irene_Sazer/2-10/Irene_Sazer_-_4_-_01_4_1438
+
+Isaac Silk and Tennessee Mowrey
+  10 (CC BY 4.0)
+    http://freemusicarchive.org/music/Isaac_Silk_and_Tennessee_Mowrey/2-10/Isaac_Silk_and_Tennessee_Mowrey_-_10_-_01_10_1975
+
+Isocore
+  Entroloquio Endocore Mix (CC BY 4.0)
+
+ISSUE Project Room
+  Elliott Sharp - ISSUE Podcast (CC BY 4.0)
+
+J Hacha de Zola
+  A curious thing (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/A_curious_thing_1542
+  Bad Fiction (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Bad_Fiction_1942
+  Black water (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Black_water_1900
+  Bubble gum (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Bubble_gum_1702
+  Dead end street (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Dead_end_street_1713
+  Falling out of chairs (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Falling_out_of_chairs_1322
+  In curtains (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/In_curtains_1328
+  On your own (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/On_your_own_1471
+  Picaro Obscuro (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Picaro_Obscuro_1552
+  Taking names (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Taking_names_1731
+  Tears of summer (CC BY 4.0)
+    http://freemusicarchive.org/music/J_Hacha_de_Zola/Picaro_Obscuro/Tears_of_summer_1684
+
+Jacques Malchance
+  Father Shapiro (CC BY 4.0)
+
+Jared C. Balogh
+  THOUGHTS OF ISIS (CC BY 4.0)
+
+Jascha Hoffman
+  V (CC BY 4.0)
+    http://freemusicarchive.org/music/Jascha_Hoffman/I-XVIII/Jascha_Hoffman_-_V_-_01_V_1513
+
+Jason Staczek
+  Archimedes (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_01_-_Archimedes
+  Back In Time (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_02_-_Back_In_Time
+  Butterballs (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_03_-_Butterballs
+  Cheap Suit (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_04_-_Cheap_Suit
+  Cyphon (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_05_-_Cyphon
+  Lacepede (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_06_-_Lacepede
+  Lumpy Gravy (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_07_-_Lumpy_Gravy
+  Mole People (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_08_-_Mole_People
+  Operator (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_09_-_Operator
+  Trackers (CC BY 4.0)
+    http://freemusicarchive.org/music/Jason_Staczek/Do_Not_Track/Do_Not_Track_Jason_Staczek_-_10_-_Trackers
+
+Jawwbone
+  Elle Exhalait (Original Mix) [M/M001] (CC BY 4.0)
+
+Jesse Futerman
+  ayngelz (short version (CC BY 4.0)
+  blue (CC BY 4.0)
+  mystery team 2090 (CC BY 4.0)
+
+Jesse Krakow
+  II (CC BY 4.0)
+    http://freemusicarchive.org/music/Jesse_Krakow/I-XVIII/Jesse_Krakow_-_II_-_01_II_1684
+
+Jesse Olsen Bay
+  8 (CC BY 4.0)
+    http://freemusicarchive.org/music/Jesse_Olsen_Bay/2-10/Jesse_Olsen_Bay_-_8_-_01_8_1023
+
+Jeva
+  brabbit (CC BY 4.0)
+  bwow (CC BY 4.0)
+  do you like? (CC BY 4.0)
+  dogdog2 (CC BY 4.0)
+  nothing matters now (CC BY 4.0)
+  poboy (CC BY 4.0)
+
+Jim Rooster
+  Blow Off Steam, Now (CC BY 3.0)
+    http://freemusicarchive.org/music/Jim_Rooster/the_wilderness_i_want/7_Track_07_-_Blow_Off_Steam_Now
+  Ecstasy is not The Enemy (CC BY 3.0)
+    http://freemusicarchive.org/music/Jim_Rooster/the_wilderness_i_want/14_Track_14_-_Ecstasy_is_not_The_Enemy
+  Fugue States (CC BY 3.0)
+    http://freemusicarchive.org/music/Jim_Rooster/the_wilderness_i_want/11_Track_11_-_Fugue_States
+  Is There Life In Here? (CC BY 3.0)
+    http://freemusicarchive.org/music/Jim_Rooster/the_wilderness_i_want/8_Track_08_-_Is_There_Life_In_Here
+  Skip to Kathmandu (CC BY 3.0)
+    http://freemusicarchive.org/music/Jim_Rooster/the_wilderness_i_want/13_Track_13_-_Skip_to_Kathmandu
+  The Last Round Didn't Last (CC BY 3.0)
+    http://freemusicarchive.org/music/Jim_Rooster/the_wilderness_i_want/16_Track_16_-_The_Last_Round_Didnt_Last
+  The Wilderness I Want (CC BY 3.0)
+    http://freemusicarchive.org/music/Jim_Rooster/the_wilderness_i_want/15_Track_15_-The_Wilderness_I_Want
+
+John Wesley Coleman
+  Blow Out The Candles And Eat Some Cake (CC BY 3.0)
+    http://freemusicarchive.org/music/John_Wesley_Coleman/The_New_Birthday_Song_Contest/Blow_Out_The_Candles_And_Eat_Some_cake
+
+Johnny Haway
+  Radio Picnic (CC BY 4.0)
+
+jonas the plugexpert
+  Gozert (cheezed chip version) (CC BY 4.0)
+
+Jonathan Zorn
+  3 (CC BY 4.0)
+    http://freemusicarchive.org/music/Jonathan_Zorn/2-10/Jonathan_Zorn_-_3_-_01_3_1437
+
+Josh Tillinghast
+  B (CC BY 4.0)
+    http://freemusicarchive.org/music/Josh_Tillinghast/A-C/Josh_Tillinghast_-_B_-_01_B_1677
+
+Josh Woodward
+  But It Did (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-06-ButItDid
+  But It Did (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-06-ButItDid
+  Cien Volando (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-08-CienVolando
+  Cien Volando (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-08-CienVolando
+  Gallows Hill (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-11-GallowsHill
+  Gallows Hill (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-11-GallowsHill
+  Gravity (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-04-Gravity
+  Gravity (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-04-Gravity
+  I Want to Destroy Something Beautiful (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-01-IWantToDestroySomethingBeautiful
+  Insomnia (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-03-Insomnia
+  Insomnia (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-03-Insomnia
+  Methylchloroisothiazolinone (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-10-Methylchloroisothiazolinone
+  Methylchloroisothiazolinone (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-10-Methylchloroisothiazolinone
+  Nincompoop (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-12-Nincompoop
+  Nincompoop (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-12-Nincompoop
+  Omaha (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-09-Omaha
+  Omaha (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-09-Omaha
+  Stickybee (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-02-Stickybee
+  Stickybee (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-02-Stickybee
+  The Raven and the Swan (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-07-TheRavenAndTheSwan
+  The Raven and the Swan (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-07-TheRavenAndTheSwan
+  The Vagabond (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings/JoshWoodward-DW-05-TheVagabond
+  The Vagabond (No Vocals) (CC BY 3.0)
+    http://freemusicarchive.org/music/Josh_Woodward/Dirty_Wings_Instrumentals/JoshWoodward-DW-NoVox-05-TheVagabond
+
+Justin Fuller
+  Range Extract (CC BY 4.0)
+
+K.I.R.K
+  Don't Go (CC BY 4.0)
+    http://freemusicarchive.org/music/Jay_Kirk/FrostClick_FrostWire_Creative_Commons_Mixtape_Vol_5_/02_KIRK_Dont_Go_Soul_Hop_FROSTCLICK_FROSTWIRE_CREATIVE_COMMONS_MIXTAPE_VOL_5
+
+Kai Engel
+  July (CC BY 4.0)
+    http://freemusicarchive.org/music/Kai_Engel/Chapter_Three__Warm/Kai_Engel_-_Chapter_Three_-_Warm_-_05_July
+  Low Horizon (CC BY 4.0)
+    http://freemusicarchive.org/music/Kai_Engel/The_Scope/Kai_Engel_-_The_Scope_-_08_Low_Horizon
+  Sunray (PON IV) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kai_Engel/Chapter_Three__Warm/Kai_Engel_-_Chapter_Three_-_Warm_-_03_Sunray_PON_IV
+  Wake Up! (CC BY 4.0)
+    http://freemusicarchive.org/music/Kai_Engel/The_Scope/Kai_Engel_-_The_Scope_-_06_Wake_Up
+  Walking Barefoot on Grass (Bonus) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kai_Engel/Chapter_Three__Warm/Kai_Engel_-_Chapter_Three_-_Warm_-_09_Walking_Barefoot_on_Grass_Bonus
+
+Karash Nikol
+  Atari Teenage Riot - Collapse of History(remix by karash nikol-2nd MIX) (CC BY 4.0)
+  loopmaster.sonar 2011.stranges breaxx5karash nikol remix) (CC BY 4.0)
+  Muthoni - Mikono Kwenye Hewa(remixed by Karash Nikol) (CC BY 4.0)
+  sandwiches (karash nikol's remix) (CC BY 4.0)
+
+Karina Denike
+  XII (CC BY 4.0)
+    http://freemusicarchive.org/music/Karina_Denike/I-XVIII/Karina_Denike_-_XII_-_01_XII_1520
+
+Kellee Maize
+  Hasta Abajo (CC BY 3.0)
+    http://freemusicarchive.org/music/Kellee_Maize/FrostWire_Creative_Commons_Mixtape_2_Side_A/Kellee_Maize__Integration__Hasta_Abajo__FrostClick_FrostWire_Mixtape_Vol_2_1393
+  In Tune (CC BY 3.0)
+    http://freemusicarchive.org/music/Kellee_Maize/FrostWire_Creative_Commons_Mixtape_3_Side_A/Kellee_Maize__In_Tune__Owl_Time__FROSTCLICK_FROSTWIRE_MIXTAPE_VOL_3
+
+Kellee Maize & J. Glaze & Mike Cash
+  Hasta Abajo Remix (J. Glaze and Mike Cash Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze__Mike_Cash/The_Remixes/Hasta_Abajo_Remix_J_Glaze_and_Mike_Cash_Remix
+
+Kellee Maize & J. Glaze & Udachi
+  Fact Is Remix (J. Glaze and Udachi Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze__Udachi/The_Remixes/Fact_Is_Remix_J_Glaze_and_Udachi_Remix
+  Owl Time (J. Glaze and Udachi Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze__Udachi/The_Remixes/Owl_Time_J_Glaze_and_Udachi_Remix
+
+Kellee Maize & J. Glaze Productions
+  Big Plans (J. Glaze Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze_Productions/The_Remixes/Big_Plans_J_Glaze_Remix
+  Catch Me (J. Glaze Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze_Productions/The_Remixes/Catch_Me_J_Glaze_Remix
+  I Insist (J. Glaze Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze_Productions/The_Remixes/I_Insist_J_Glaze_Remix
+  In The Night - Game of Thrones Remake (J. Glaze Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze_Productions/The_Remixes/In_The_Night_-_Game_of_Thrones_Remake_J_Glaze_Remix
+  In Tune (J. Glaze Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze_Productions/The_Remixes/In_Tune_J_Glaze_Remix
+  Mad Humans (J. Glaze Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kellee_Maize__J_Glaze_Productions/The_Remixes/Mad_Humans_J_Glaze_Remix
+
+Kevin MacLeod
+  Call to Adventure (CC BY 4.0)
+  Call to Adventure (CC BY 3.0)
+    http://freemusicarchive.org/music/Kevin_MacLeod/2013/Call_to_Adventure_1089
+  Clean Soul (CC BY 4.0)
+  Clean Soul (CC BY 3.0)
+    http://freemusicarchive.org/music/Kevin_MacLeod/2013/Clean_Soul_1793
+
+Kosta T
+  "Кусочки Фри" by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_03_-_-_1690
+  1... 2..... 3!!! (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_09_1_2_3
+  ALLBIOM by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_02_ALLBIOM_1101
+  cdc1 (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_05_cdc1
+  cdc2 (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_06_cdc2
+  cdc3 (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_07_cdc3
+  Composition (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_10_Composition
+  D Doll by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_07_D_Doll_1732
+  DOWNHOUSE DUO ft. DU by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_04_DOWNHOUSE_DUO_ft_DU_1989
+  EPIC by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_05_EPIC_1243
+  Exlibris (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_11_Exlibris
+  Fresh for N (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_04_Fresh_for_N
+  impression (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_14_impression
+  Informality (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_09_Informality
+  izdaleka (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_07_izdaleka
+  kat (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_04_kat
+  Never You Find Me (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_12_Never_You_Find_Me
+  Nik by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_Nik
+  Nikotin by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_Nikotin
+  Paranoidoll by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_Paranoidoll
+  Permskii Krai! ("я против крайностей") by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Permskii_Krai____1770
+  SickNik( by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_09_SickNik_1816
+  Spaces of L (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_08_Spaces_of_L
+  баба нам кевалам (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_17___
+  бесплатно (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_13__1572
+  Благодарю за внимание (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_07____1673
+  в раздумьи (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_06___1451
+  варево (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_05_
+  воды (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_08__1444
+  возьми мои грехи (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_07____1727
+  вы пле (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_10__
+  выходи за меня (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_14____1013
+  Девять минут решают всё... by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_06_____1441
+  день (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_01_
+  добрые слова (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_05__
+  Друдба (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_01__1744
+  Друзья (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_03__1708
+  Звонкий Голос (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_13__
+  Израненная .... (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_06__
+  искренне (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_08__1827
+  йога (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_09__1402
+  кушайте музыку (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_16__
+  микровиты (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_11__1910
+  Мудрый (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_09__1173
+  намаскар (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_15_
+  не зарекайся (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_11___1158
+  не звонит (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_13___1157
+  не знаю (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_02___1414
+  не от мира сего (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_15_____1559
+  не пишет (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_12___1577
+  не привязывайся (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_10___1584
+  недовольный (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_16_
+  нет ж (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_01__
+  ново (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_01__1189
+  Она Ангел, Мама, Она Ангел! (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_02_____
+  оттяжки (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_06__1980
+  Отче Наш (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_03___1642
+  Отче Наш 2 (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_04___2
+  пальцы в яд (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_03___
+  партии (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_03__1188
+  печально всё как-то ... (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_14___-_
+  пиши (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_02__1295
+  ПО-ХУ-галло/ю кое-что-то (рак678ое5ен7шщ5емвас пганоепи6гпще6рего8о) (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_02_---_--_678575_668
+  поп (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_06__1038
+  приближение (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_05__1455
+  Работа на небесах (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_08____1449
+  рептилия (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_02__1117
+  с воздухом (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_04___1664
+  состояние (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_04_
+  съёживает... (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/MMMMMMMMMMacbeth/Kosta_T_-_MMMMMMMMMMacbeth_-_08_
+  такая ностальгия (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1905/Kosta_T_-__-_05___1351
+  Третий день весны (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_03___
+  умереть от счастья (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/Relax_Violin/Kosta_T_-_Relax_Violin_-_01___
+  хе (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/__1421/Kosta_T_-___-_12_
+  чистота (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/_1595/Kosta_T_-__-_12__1154
+  Что хочешь... by Kosta T (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T/ALLBIOM_1918/Kosta_T_-_ALLBIOM_-_08___1834
+
+Kosta T ft. A-a
+  нет (CC BY 4.0)
+    http://freemusicarchive.org/music/Kosta_T_ft_A-a/_1595/A-a_ft_Kosta_T_-__-_10_
+
+Kostas Gus Gadinis
+  Aebali (CC BY 4.0)
+
+Krestovsky
+  My Last Nerve (CC BY 4.0)
+
+Kusum
+  In The Tube (CC BY 4.0)
+
+Lamprey
+  Transmit (CC BY 4.0)
+    http://freemusicarchive.org/music/Lamprey/FrostClick_FrostWire_Creative_Commons_Mixtape_Vol_5_/27_Lamprey_Transmit_The_Greener_Grass_FROSTCLICK_FROSTWIRE_CREATIVE_COMMONS_MIXTAPE_VOL_5
+
+Laura Sheeran
+  Ag Chuimhniú (CC BY 3.0)
+    http://freemusicarchive.org/music/Laura_Sheeran/Music_for_the_Deep_Woods/04_Ag_Chuimhni
+  Lupine Rot (CC BY 3.0)
+    http://freemusicarchive.org/music/Laura_Sheeran/Music_for_the_Deep_Woods/01_Lupine_Rot_1305
+  Rain Song (CC BY 3.0)
+    http://freemusicarchive.org/music/Laura_Sheeran/Music_for_the_Deep_Woods/05_Rain_Song
+  Suspension Belt (CC BY 3.0)
+    http://freemusicarchive.org/music/Laura_Sheeran/Music_for_the_Deep_Woods/03_Suspension_Belt
+  Under the Ice (CC BY 3.0)
+    http://freemusicarchive.org/music/Laura_Sheeran/Music_for_the_Deep_Woods/02_Under_the_Ice
+
+Lili Labassi
+  Mazal Haye Mazal (CC BY 4.0)
+
+Lily Taylor
+  9 (CC BY 4.0)
+    http://freemusicarchive.org/music/Lily_Taylor/2-10/Lily_Taylor_-_9_-_01_9_1214
+
+Little Glass Men
+  Biolumina (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Kelp_Grooves/Biolumina_L2
+  Blackout & Blue (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Debut_EP/Blackout__Blue_MP
+  Clover (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Spontaneous_Album_Sampler/Clover
+  Dream Blaze (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Spontaneous_Album_Sampler/Dream_Blaze
+  Falling into You (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Kelp_Grooves/Falling_into_You
+  Golden (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Debut_EP/Golden_1541
+  Kelp Grooves (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Kelp_Grooves/Kelp_Grooves
+  Modulation of the Spirit (CC BY 3.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Debut_EP/Modulation_of_the_Spirit_WB
+  Orca (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Kelp_Grooves/Orca
+  Play Pelagic (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Kelp_Grooves/Play_Pelagic
+  Spontaneous Existence (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Spontaneous_Album_Sampler/Spontaneous_Existence
+  Westside Chillers (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Debut_EP/Westside_Chillers_WB
+  Your Pulse (CC BY 4.0)
+    http://freemusicarchive.org/music/Little_Glass_Men/Spontaneous_Album_Sampler/Your_Pulse
+
+lo-fi is sci-fi
+  Behold! The New Design! (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_08_Behold_The_New_Design
+  Blood for Dracula (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_01_Blood_for_Dracula
+  Deep Red (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_06_Deep_Red
+  God's Will (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_07_Gods_Will
+  Grandfather (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_10_Grandfather
+  I Can Be Your Love (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_02_I_Can_Be_Your_Love
+  I Can See the Future (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_05_I_Can_See_the_Future
+  I Do It Cause It's Right (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_06_I_Do_It_Cause_Its_Right
+  I Want to Change You (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_03_I_Want_to_Change_You
+  I Will Take You Home (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_03_I_Will_Take_You_Home
+  I'm Not Through With You (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_07_Im_Not_Through_With_You
+  I'm On a Talk Show (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_04_Im_On_a_Talk_Show
+  If Only She Knew (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_05_If_Only_She_Knew
+  If You Think I Won't Do This... (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_04_If_You_Think_I_Wont_Do_This
+  Interactive (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_08_Interactive
+  It Seems Like I Was Just Here (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_04_It_Seems_Like_I_Was_Just_Here
+  Jimmy Prefers to Freelance (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_03_Jimmy_Prefers_to_Freelance
+  Joss Whedon (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/20131230160038190/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_09_Joss_Whedon
+  Learn to Submit (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_04_Learn_to_Submit
+  March to the Sky (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_02_March_to_the_Sky
+  Oil on Glass (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_06_Oil_on_Glass
+  Phase IV (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_10_Phase_IV
+  Psycho II (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_08_Psycho_II
+  Set This Thing on Fire (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_06_Set_This_Thing_on_Fire
+  Silent Night, Bloody Night (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_02_Silent_Night_Bloody_Night
+  Song About Ghosts + Family (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_05_Song_About_Ghosts__Family
+  Technology (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_01_Technology
+  The Script You Wrote is Terrible (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_02_The_Script_You_Wrote_is_Terrible
+  The Stars Are Closer Than You (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_09_The_Stars_Are_Closer_Than_You
+  Then I Believe You (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_07_Then_I_Believe_You
+  Time Life (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_01_Time_Life
+  We Start the Cure in Paris (CC BY 3.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me_1652/lo-fi_is_sci-fi_-_O_Great_Queen_Electric_What_Do_You_Have_Waiting_for_Me-_-_03_We_Start_the_Cure_in_Paris
+  You Are a Pipe (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_05_You_Are_a_Pipe
+  You Are Not Afraid of Me (I Am Not Afraid of You) (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/We_Were_Wrong_1277/lo-fi_is_sci-fi_-_We_Were_Wrong_-_07_You_Are_Not_Afraid_of_Me_I_Am_Not_Afraid_of_You
+  You're Assuming the Gravity Wouldn't Crush You Instantly (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/This_Silent_Bloody_Night/lo-fi_is_sci-fi_-_This_Silent_Bloody_Night_-_09_Youre_Assuming_the_Gravity_Wouldnt_Crush_You_Instantly
+  You've Got the Body + I've Got the Brains (CC BY 4.0)
+    http://freemusicarchive.org/music/lo-fi_is_sci-fi/The_Black_Hole/lo-fi_is_sci-fi_-_The_Black_Hole_-_01_Youve_Got_the_Body__Ive_Got_the_Brains
+
+Los Amparito
+  Cuatrocienegas (con Carla Morrison) (CC BY 4.0)
+  Dicen (con Nubla) (CC BY 4.0)
+  Fata Morgana (con Lucrecia Dalt) (CC BY 4.0)
+
+Los Mundos
+  No me grites (CC BY 4.0)
+
+Loz Kaye
+  Procedure Must Be Followed (CC BY 4.0)
+
+Lucas Gonze
+  Amy Waltz, Nov 12 2012 (CC BY 4.0)
+  Hollow Poplar (CC BY 4.0)
+
+Luna y Delgado
+  Sal A Tus Puertas (CC BY 4.0)
+
+Machinefabriek
+  WORM edit (CC BY 4.0)
+
+Malaventura
+  Crying (CC BY 4.0)
+
+Mallory Sanger
+  Sangerfly (CC BY 3.0)
+    http://freemusicarchive.org/music/Mallory_Sanger/Sangerfly/Mallory_Sanger_-_Sangerfly
+
+Marco Raaphorst
+  grimey patches (CC BY 4.0)
+  kindergitaar (CC BY 4.0)
+  Lekkahland (CC BY 4.0)
+  Peru (CC BY 4.0)
+
+Marcus Obst
+  Trafic Tonalité (CC BY 3.0)
+    http://freemusicarchive.org/music/Marcus_Obst/Trafic_Tonalit/Trafic_Tonalit
+  Trafic Tonalité - Drone (Bonus) (CC BY 3.0)
+    http://freemusicarchive.org/music/Marcus_Obst/Trafic_Tonalit/Trafic_Tonalit_-_Drone_Bonus
+  Trafic Tonalité - Sequenceur (Bonus) (CC BY 3.0)
+    http://freemusicarchive.org/music/Marcus_Obst/Trafic_Tonalit/Trafic_Tonalit_-_Sequenceur_Bonus
+
+masonik
+  Amanesmenon (CC BY 4.0)
+  Dr Saad Killick Frustrated in Ambient 666 Doom (CC BY 4.0)
+  Rovolotion In The Kreenery 1 (CC BY 4.0)
+  Rovolotion In The Kreenery 2 (CC BY 4.0)
+  Rovolotion In The Kreenery 3 (CC BY 4.0)
+  Saads Bulldog Stays on Target for Cheeseburger Dorgonix in Dub (CC BY 4.0)
+
+McCloud Zicmuse
+  Birthday Song (CC BY 3.0)
+    http://freemusicarchive.org/music/McCloud_Zicmuse/The_New_Birthday_Song_Contest/Birthday_Song
+
+Melvyn Poore / Jonathan Harvey
+  Jonathan Harvey: Lightness And Weight (for tuba and orchestra) (CC BY 4.0)
+
+Michael Byron
+  A Bird Revealing the Unknown to the Sky (CC BY 4.0)
+
+Michael Mellender
+  7 (CC BY 4.0)
+    http://freemusicarchive.org/music/Michael_Mellender/2-10/Michael_Mellender_-_7_-_01_7_1056
+
+Michael Riepen
+  Happy Birthday (CC BY 3.0)
+    http://freemusicarchive.org/music/Michael_Riepen/The_New_Birthday_Song_Contest/Happy_Birthday_1329
+
+Michett
+  Demolition (CC BY 4.0)
+  Planes (CC BY 4.0)
+  Soothie (CC BY 4.0)
+
+milch of source
+  wonderstruck animals live ver (CC BY 4.0)
+
+Misiaczek
+  animal a sangchaud (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/animal_a_sangchaud
+  avoir la peau de l'homme grenouille (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/avoir_la_peau_de_lhomme_grenouille
+  aïe aïe aïe (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/ae_ae_ae
+  but you prefer johnny cash (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/but_you_prefer_johnny_cash
+  champagne ardennes (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/champagne_ardennes
+  gelisht (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/gelisht
+  gelisht (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/gelisht_1249
+  grande fresque (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/grande_fresque
+  i love brigitte (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/i_love__brigitte
+  je sui ton 4x4 (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/je_sui_ton_4x4
+  la descente au flambeau (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/la_descente_au_flambeau
+  safari truites (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/safari_truites
+  venise et ses canaux (CC BY 2.0)
+    http://freemusicarchive.org/music/Misiaczek/La_Fantaisie_des_Biches/venise_et_ses_canaux
+
+Miss Inah & The Sweet Malay Entertainers
+  Sesalken Oentoeng (CC BY 4.0)
+
+Monk Turner + Fascinoma
+  It's Your Birthday! (CC BY 3.0)
+    http://freemusicarchive.org/music/Monk_Turner__Fascinoma/The_New_Birthday_Song_Contest/Its_Your_Birthday_1839
+
+Monosov/Swirnoff
+  Composition For Tape, Organ, and Drum Machine (CC BY 4.0)
+
+Moona Luna
+  Beautiful Birthday (CC BY 3.0)
+    http://freemusicarchive.org/music/Moona_Luna/The_New_Birthday_Song_Contest/10_Beautiful_Birthday
+
+Mountain Range
+  It's Lonely Around People, Too (CC BY 4.0)
+
+Mouzhan Yousefi Carton
+  A (CC BY 4.0)
+    http://freemusicarchive.org/music/Mouzhan_Yousefi_Carton/A-C/Mouzhan_Yousefi_Carton_-_A_-_01_A_1266
+
+Mystery Mammal
+  Apollo (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Apollo_1080
+  Asylum (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Asylum
+  Conversation Piece (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Conversation_Piece
+  Crush (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mystery_Mammal_-_04_-_Crush
+  Data (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Data_1129
+  Edge (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mystery_Mammal_-_06_-_Edge
+  He Said, She Said (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mystery_Mammal_-_07_-_He_Said_She_Said
+  Lonely Satellite (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Lonely_Satellite
+  Machine Language (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mystery_Mammal_-_08_-_Machine_Language
+  Mo Mo Modem (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mo_Mo_Modem
+  Robot Heart (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Robot_Heart
+  Speeding Speech (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mystery_Mammal_-_11_-_Speeding_Speech
+  There Is Another System (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mystery_Mammal_-_13_-_There_Is_Another_System
+  There Is Something Wrong (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/There_Is_Something_Wrong
+  Ugh! Humans Can Join (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Ugh_Humans_Can_Join
+  Wonders Of Modern Technology (CC BY 4.0)
+    http://freemusicarchive.org/music/Mystery_Mammal/Wonders_Of_Modern_Technology/Mystery_Mammal_-_15_-_Wonders_Of_Modern_Technology
+
+Nadja
+  2012-05-09 Alte Meierei - Kiel (CC BY 3.0)
+    http://freemusicarchive.org/music/Nadja/2012-05-09_Live__Alte_Meierei_-_Kiel_DE/2012-05-09_Alte_Meierei_-_Kiel
+  Breakpoint (CC BY 3.0)
+    http://freemusicarchive.org/music/Nadja/2010-02-19_Live__The_Garrison_Toronto_Canada/03_Breakpoint
+  Sky Burial (CC BY 3.0)
+    http://freemusicarchive.org/music/Nadja/2010-02-19_Live__The_Garrison_Toronto_Canada/02_Sky_Burial
+  The Bungled & The Botched (CC BY 3.0)
+    http://freemusicarchive.org/music/Nadja/2010-02-19_Live__The_Garrison_Toronto_Canada/01_The_Bungled__The_Botched
+
+Naran
+  Arabion dream (CC BY 4.0)
+  Bouliane (CC BY 4.0)
+  Bouliuon (CC BY 4.0)
+  Create-your-day (CC BY 4.0)
+  Raynee Moarning (CC BY 4.0)
+  Tombune (CC BY 4.0)
+  Umda (CC BY 4.0)
+  Yamama (CC BY 4.0)
+
+Nicky Cook
+  I am just a secretary (CC BY 4.0)
+  I don't want to know that! (CC BY 4.0)
+  Je ne veux pas savoir ca! (CC BY 4.0)
+
+Noidboy
+  J.S. Mill (A Small Remix) (CC BY 4.0)
+
+None Music
+  Growth of the Soil (CC BY 4.0)
+  Seizure's Palace (CC BY 4.0)
+
+Novelty Citizen
+  Keep Out and Come Back (CC BY 4.0)
+    http://freemusicarchive.org/music/Novelty_Citizen/Keep_Out_and_Come_Back/Novelty_Citizen_-_Keep_Out_and_Come_Back
+
+Number One Sun
+  Angrobob (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/Angrobob
+  Four (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/Four
+  God Loves the Arcane (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/God_Loves_the_Arcane
+  Industrico (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/Industrico
+  One (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/One
+  The Dire Nimbus (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/The_Dire_Nimbus
+  Three (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/Three
+  Two (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/Two_1128
+  Wheres the Meat (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/Wheres_the_Meat
+  Wineo Holey Rolley (CC BY 3.0)
+    http://freemusicarchive.org/music/Number_One_Sun/Fat_China_Vagina/Wineo_Holey_Rolley
+
+One Half of Example: None
+  Happy Birthday (CC BY 3.0)
+    http://freemusicarchive.org/music/One_Half_of_Example_None/The_New_Birthday_Song_Contest/01_Happy_Birthday
+
+P C III
+  20/20 Vision (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/20_20_Vision
+  A.W.A.R.M. Signal (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/AWARM_Signal/AWARM_Signal
+  A.W.A.R.M. Signal Long (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/AWARM_Signal_Long_1_hour_long/AWARM_Signal_Long
+  Black Or White Oar (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Black_or_White_Oar/Black_Or_White_Oar
+  Brumby At Full Gallop (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Brumby_At_Full_Gallop/Brumby_At_Full_Gallop
+  Decade Continue (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/20161201181628665/Decade_Continue_Final_Done
+  In the Garden (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/In_the_Garden_1958
+  It Feels Good (To Feel Good Again) (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/It_Feels_Good_To_Feel_Good_Again
+  Listen (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Listen/Listen_2015
+  Onistwave (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/Onistwave
+  Prayingspace (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/Prayingspace
+  Remembering Past Everything (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/Remembering_Past_Everything_1239
+  Snoday (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/Snoday
+  The Interesting Actual (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/The_Interesting_Actual/The_Interesting_Actual
+  The Whisper (CC BY 4.0)
+    http://freemusicarchive.org/music/P_C_III/Ad_Astra_Vol_II/The_Whisper
+
+Pachač a Juskanič Slovenská Orkestra
+  Žnivarský Čardáš, Čast 1 (CC BY 4.0)
+
+Paris Solemn
+  100 Bags (CC BY 4.0)
+    http://freemusicarchive.org/music/Paris_Solemn/Square_One/100_Bags_1642
+  Electro Freestyle (CC BY 4.0)
+    http://freemusicarchive.org/music/Paris_Solemn/Square_One/paris_solemn_-_02_-_electro_freestyle
+  Hectic Freestyle (CC BY 4.0)
+    http://freemusicarchive.org/music/Paris_Solemn/Square_One/paris_solemn_-_03_-_hectic_freestyle
+  I'm a Boss (CC BY 4.0)
+    http://freemusicarchive.org/music/Paris_Solemn/Square_One/Im_a_Boss
+  Still Hurt (CC BY 4.0)
+    http://freemusicarchive.org/music/Paris_Solemn/Square_One/Still_Hurt
+
+Pat Moran
+  XVII (CC BY 4.0)
+    http://freemusicarchive.org/music/Pat_Moran/I-XVIII/Pat_Moran_-_XVII_-_01_XVII_1757
+
+PC-ONE
+  Ignite To Light (CC BY 4.0)
+    http://freemusicarchive.org/music/PC-ONE/SGONS/PC-ONE_Ignite
+  Love (CC BY 4.0)
+    http://freemusicarchive.org/music/PC-ONE/Wilderness/Love_1967
+  PC-ONE Ignite To Light (Instrumental Acoustic) (CC BY 4.0)
+    http://freemusicarchive.org/music/PC-ONE/PC-ONE_SGONS_Instrumentals/PC-ONE_Ignite_Instrumental
+
+Pedro Buschi
+  SE CONFIRMO pedro buschi (CC BY 4.0)
+
+Peter Rudenko
+  Back Home (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/06_-_Peter_Rudenko_-_Back_Home
+  Closing (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/15_Etudes/16_-_Peter_Rudenko_-_Closing
+  Haiku (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/07_-_Peter_Rudenko_-_Haiku
+  Incomplete (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/10_-_Peter_Rudenko_-_Incomplete
+  Inhale (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/04_-_Peter_Rudenko_-_Inhale
+  Last Days Of Summer (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/05_-_Peter_Rudenko_-_Last_Days_Of_Summer
+  Lights Out (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/08_-_Peter_Rudenko_-_Lights_Out
+  Smile On (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/01_-_Peter_Rudenko_-_Smile_On
+  Them (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/09_-_Peter_Rudenko_-_Them
+  Them Part 2 (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/11_-_Peter_Rudenko_-_Them_Part_2
+  When It Rains (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/03_-_Peter_Rudenko_-_When_It_Rains
+  When It Rains Part 2 (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/12_-_Peter_Rudenko_-_When_It_Rains_Part_2
+  Winter Sun (CC BY 3.0)
+    http://freemusicarchive.org/music/Peter_Rudenko/Incomplete/02_-_Peter_Rudenko_-_Winter_Sun
+
+Philipp Weigl
+  Even when we fall (CC BY 4.0)
+    http://freemusicarchive.org/music/Philipp_Weigl/Sound-trax/Philipp_Weigl_-_02_-_Even_when_we_fall
+  Like Starlight through a Veil (CC BY 4.0)
+    http://freemusicarchive.org/music/Philipp_Weigl/Sound-trax/Philipp_Weigl_-_04_-_Like_Starlight_through_a_Veil
+
+Pierlo
+  Capt Seagull's Excapture (CC BY 4.0)
+  Clutter Pool (CC BY 4.0)
+  Entroloquio (CC BY 4.0)
+  Erdos (CC BY 4.0)
+  J.S. Mill (CC BY 4.0)
+  Madre Shapiro (CC BY 4.0)
+  Mildende Wirkung (CC BY 4.0)
+  Monkey's Knotty Pep-Talk (CC BY 4.0)
+  Pivoting On Chroma Key 27 (CC BY 4.0)
+  Up It Up (CC BY 4.0)
+
+Poland
+  Waygone (CC BY 4.0)
+
+Primix For Kids
+  Up It Up The Gut! (CC BY 4.0)
+
+Professor Dwaram Venkataswami Naidu
+  Thanam-Kalyani (CC BY 4.0)
+
+Quaro
+  Back to the Fire (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Back_to_the_Fire
+  Black Radiations (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Black_Radiations
+  Mutter (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Mutter
+  Mutter (Instrumental) (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Mutter_Instrumental
+  Nidra (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Nidra
+  Poison (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Poison
+  Psion (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Psion
+  Summon (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Summon
+  Yojimbo (CC BY 4.0)
+    http://freemusicarchive.org/music/Quaro/EP_1573/Quaro_-_Yojimbo
+
+Quaro/Bruno Del Ben
+  Lost (CC BY 4.0)
+    http://freemusicarchive.org/music/QuaroBruno_Del_Ben/EP_1573/Quaro_-_Lost_ft_Bruno_Del_Ben
+
+Readings from the Lesbian Herstory T-Shirt Archive
+  ulrike (CC BY 4.0)
+
+Rob Walker
+  Art of the Groove (w/ Brent Jensen) (CC BY 4.0)
+
+RoccoW
+  Blargh (CC BY 4.0)
+  Braadslee (CC BY 4.0)
+  Break-A-Leg (CC BY 4.0)
+  Chipho instrumental (CC BY 4.0)
+  Chips Got Kicks (CC BY 4.0)
+  DM1 + LSDJ Jam Session (CC BY 4.0)
+  Fuckaboing (CC BY 4.0)
+  Hello (Chiptune Cover) (CC BY 4.0)
+  Ideetje (Extended) (CC BY 4.0)
+  Lady Bad Luck (VRC6) (CC BY 4.0)
+  lalalalala lala lala (CC BY 4.0)
+  Let's Start Out Slow (CC BY 4.0)
+  Vengaboys - Boom Boom Boom Boom!! (LSDJ Remix) (CC BY 4.0)
+  Weather (CC BY 4.0)
+
+Roglok
+  Erdos Rmx (CC BY 4.0)
+
+Rolemusic
+  A ninja among oscillators (CC BY 4.0)
+  Beach Wedding Dance (CC BY 4.0)
+    http://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer/07_rolemusic_-_beach_wedding_dance
+  Besos y Abrazos (CC BY 4.0)
+  Chasing The Port Chains (CC BY 4.0)
+    http://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer/02_rolemusic_-_chasing_the_port_chains
+  Cold Chains (CC BY 3.0)
+  Crush At Maracas Bar (CC BY 4.0)
+    http://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer/03_rolemusic_-_crush_at_maracas_bar
+  He Plays Me The Best Rhythms (CC BY 4.0)
+    http://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer/06_rolemusic_-_he_plays_me_the_best_rhythms
+  Neogauge (CC BY 4.0)
+  She Is My Best Treasure (CC BY 4.0)
+    http://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer/05_rolemusic_-_she_is_my_best_treasure
+  Shinamon No Neko (CC BY 3.0)
+  Shipwreck In The Pacific Ocean (CC BY 4.0)
+    http://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer/01_rolemusic_-_shipwreck_in_the_pacific_ocean
+  Sreda Vniecaps (CC BY 4.0)
+  The Pirate And The Dancer (CC BY 4.0)
+    http://freemusicarchive.org/music/Rolemusic/The_Pirate_And_The_Dancer/04_rolemusic_-_the_pirate_and_the_dancer
+  The Will (CC BY 4.0)
+  Yokushun (CC BY 3.0)
+
+Ron Shalom
+  5 (CC BY 4.0)
+    http://freemusicarchive.org/music/Ron_Shalom/2-10/Ron_Shalom_-_5_-_01_5_1786
+
+ROZKOL
+  '75 (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_14_75
+  Ambient I-IV (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_19_Ambient_I-IV
+  Asleep Too Long (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_11_Asleep_Too_Long
+  Broadcast (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_09_Broadcast
+  Called Your Bluff (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_04_Called_Your_Bluff
+  Closing In (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_07_Closing_In
+  Droning (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_15_Droning
+  Factory (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_02_Factory
+  Fever Dream (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_08_Fever_Dream
+  Grunt (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_17_Grunt
+  Intro (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_01_Intro
+  Last Time (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_12_Last_Time
+  March On It (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_16_March_On_It
+  Memorial (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_10_Memorial
+  No Cause For Alarm (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_03_No_Cause_For_Alarm
+  Orders (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_05_Orders
+  Rush In - Soft Exit (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_18_Rush_In_-_Soft_Exit
+  That Place (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_06_That_Place
+  Waltz (CC BY 4.0)
+    http://freemusicarchive.org/music/ROZKOL/I_1566/ROZKOL_-_I_-_13_Waltz
+
+Rufus Mandelbrock
+  Wildende Mirkung (CC BY 4.0)
+
+Ryan Little
+  Too Far Gone (CC BY 4.0)
+
+Salakapakka Sound System
+  37_siis_27 (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/07-37_siis_27
+  Beach blanket bingo (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/09-Beach_blanket_bingo
+  Bee haven (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Behaviour_state/07-SALAKAPAKKA_SOUND_SYSTEM-Bee_haven
+  Behave like motor (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Behaviour_state/05-SALAKAPAKKA_SOUND_SYSTEM-Behave_like_motor
+  Behaviour statistics (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Behaviour_state/03-SALAKAPAKKA_SOUND_SYSTEM-Behaviour_statistics
+  Celebration of the moon (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/09-Celebration_of_the_moon
+  Class war (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/War_1605/01-Class_war
+  Descend into hell 3 (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/05-Descend_into_hell_3
+  Emilian päänahka (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/03-Emilian_pnahka
+  entrance music (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Buddha_Machines_On_Fire_vol2/01-entrance_music
+  Field recording from Thailand (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/04-field_recording_from_Thailand
+  First week (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Drunk_for_three_weeks_FMA_exclusive_mini-album_1253/01-first_week
+  Gang war (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/War_1605/04-Gang_war
+  Hanged man (Ruth White cover) (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/04-Hanged_man_Ruth_White_cover
+  Henki ei kulje 2 (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/02-Henki_ei_kulje_2
+  Hotel balcony at night (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/08-Hotel_balcony_at_night
+  Hölle (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/11-Hlle
+  Information war (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/War_1605/03-Information_war
+  L´internationale backing track (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/12-Internationale_backing_track
+  Men at work (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/06-Men_at_work
+  Monks mantras and methamphetamine (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/03-Monks_mantras_and_methamphetamine
+  Motorond (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Behaviour_state/01-SALAKAPAKKA_SOUND_SYSTEM-Motorond
+  Music for headaches (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/10-Music_for_headaches
+  Noble art of white slavery 2 (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/13-Noble_art_of_white_slavery_2
+  One minute 24 (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/06-One_Minute_24
+  Race war (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/War_1605/02-Race_war
+  Ruttopuiston kävelevä vainaja (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/05-Ruttopuiston_kvelev_vainaja
+  Second week (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Drunk_for_three_weeks_FMA_exclusive_mini-album_1253/02-second_week
+  Street buddha (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/07-Street_buddha
+  Tebe poyem (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/08-Tebe_poyem
+  The death of Kelsang Namtso (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/02-The_death_of_Kelsang_Namtso
+  The end (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Drunk_for_three_weeks_FMA_exclusive_mini-album_1253/04-the_end
+  Thibetaurus (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Buddha_Machines_On_Fire_vol2/03-Thibetaurus
+  Third week (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Drunk_for_three_weeks_FMA_exclusive_mini-album_1253/03-third_week
+  Time is running out (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/01-Time_is_running_out
+  Venezuela part 3 (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/11-Venezuela_part_3
+  Watersports (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/La_Musique_Concrte_part_2_1318/10-Watersports
+  World war 3 (CC BY 3.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/War_1605/05-World_war_3
+  Zenophobic (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Buddha_Machines_On_Fire_vol2/02-Zenophobic
+  Äiti joku tuijottaa meitä metsästä (CC BY 1.0)
+    http://freemusicarchive.org/music/Salakapakka_Sound_System/Different_faces_of_Triple-S_collected_works_2004-2010/01-iti_joku_tuijottaa_meit_metsst
+
+Salifu Titah's Band
+  Babu Me-Ee-Say Ala (CC BY 4.0)
+
+Salmo
+  69 la dernière seconde (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/08_69_la_dernire_seconde
+  Boreal (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/04_Boreal
+  introduction à La chute de la tête du roi (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/09_introduction__La_chute_de_la_tte_du_roi
+  Kaos (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/06_Kaos
+  Kaos o MoMa (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/07_Kaos_o_MoMa
+  L'arbre (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/02_Larbre
+  L'intermede (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/05_Lintermede
+  L'Irlandais (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/03_LIrlandais
+  La chute de la tête du roi (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/10_La_chute_de_la_tte_du_roi
+  La crue (CC BY 4.0)
+    http://freemusicarchive.org/music/Salmo/Kaos_O_Labo_Piece_of_Wood/01_La_crue
+
+Samuel Corwin
+  9 Wood Street, Bangalore (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-01-9_Wood_Street_Bangalore
+  Bell and Echo at Ganga Aarti, Haridwar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-33-Bell_and_Echo_at_Ganga_Aarti_Haridwar
+  Between Half-Moon and Paradise Beach, Gokarna (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-11-Between_Half-Moon_and_Paradise_Beach_Gokarna
+  Birds at Cubbon Park, Bangalore (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-16-Birds_at_Cubbon_Park_Bangalore
+  Bowl-Pressing Machine, Jodhpur (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-17-Bowl-Pressing_Machine_Jodhpur
+  Camelbell, Great Thar Desert (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-21-Camelbell_Great_Thar_Desert
+  Cicadas in Rhododendrons on the Trail to Ghorepani, Nepal (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-18-Cicadas_in_Rhododendrons_on_the_Trail_to_Ghorepani_Nepal
+  Distant Temple Ritual, Naggar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-18-Distant_Temple_Ritual_Naggar
+  Doing the Dishes at the Golden Temple, Amritsar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-12-Doing_the_Dishes_at_the_Golden_Temple_Amritsar
+  Drum Circle, Gokarna (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-13-Drum_Circle_Gokarna
+  Drums and Bells Above Jatarghat, Varanasi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-31-Drums_and_Bells_Above_Jatarghat_Varanasi
+  Early Morning Pony Herd in Timang, Nepal (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-14-Early_Morning_Pony_Herd_in_Timang_Nepal
+  Encountering a Baby Goat, Great Thar Desert (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-15-Encountering_a_Baby_Goat_Great_Thar_Desert
+  Ganga Aarti Ceremony II, Haridwar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-25-Ganga_Aarti_Ceremony_II_Haridwar
+  Ganga Aarti Ceremony III, Haridwar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-26-Ganga_Aarti_Ceremony_III_Haridwar
+  Ganga Aarti Ceremony IV, Haridwar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-27-Ganga_Aarti_Ceremony_IV_Haridwar
+  Ganga Aarti Ceremony V, Haridwar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-28-Ganga_Aarti_Ceremony_V_Haridwar
+  Ganga Aarti Ceremony, Haridwar (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-24-Ganga_Aarti_Ceremony_Haridwar
+  Horses Trot Down from Tiffin Top, Nainital (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-19-Horses_Trot_Down_from_Tiffin_Top_Nainital
+  Jach Festival in Kulu Valley, Jana (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-32-Jach_Festival_in_Kulu_Valley_Jana
+  Kids at School, Kochi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-06-Kids_at_School_Kochi
+  Kids Play Large Kettle Drum for Holi Festival, Jodhpur (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-07-Kids_Play_Large_Kettle_Drum_for_Holi_Festival_Jodhpur
+  Mahashivaratri Mela Festival II, Gokarna (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-13-Mahashivaratri_Mela_Festival_II_Gokarna
+  Mahashivaratri Mela Festival III, Gokarna (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-14-Mahashivaratri_Mela_Festival_III_Gokarna
+  Mahashivaratri Mela Festival, Gokarna (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-12-Mahashivaratri_Mela_Festival_Gokarna
+  Mosque and Traffic II, Kochi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-16-Mosque_and_Traffic_II_Kochi
+  Mosque and Traffic, Kochi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-15-Mosque_and_Traffic_Kochi
+  Naga Worship Ceremony II, Pokhara, Nepal (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-30-Naga_Worship_Ceremony_II_Pokhara_Nepal
+  Naga Worship Ceremony, Pokhara, Nepal (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-29-Naga_Worship_Ceremony_Pokhara_Nepal
+  Pack of Rabid Dogs on Full Moon, Varanasi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-03-Pack_of_Rabid_Dogs_on_Full_Moon_Varanasi
+  Prayer Reading at Birthplace of Hanuman on Anjanadri Hill, Kishkindha (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-11-Prayer_Reading_at_Birthplace_of_Hanuman_on_Anjanadri_Hill_Kishkindha
+  Quarrel in a Small Village, Train Between Bangalore and Kochi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-08-Quarrel_in_a_Small_Village_Train_Between_Bangalore_and_Kochi
+  Rain and Thunderstorm at Lallgarh Palace, Bikaner (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-09-Rain_and_Thunderstorm_at_Lallgarh_Palace_Bikaner
+  Rowboat on Ganga River, Varanasi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-10-Rowboat_on_Ganga_River_Varanasi
+  Santoor and Tabla at Assi Ghat, Varanasi (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-34-Santoor_and_Tabla_at_Assi_Ghat_Varanasi
+  Sari Printer in Old Neighborhood, Bangalore (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-02-Sari_Printer_in_Old_Neighborhood_Bangalore
+  US Ambassador to Nepal Speaks to US Embassy after Earthquake, Kathmandu, Nepal (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-04-US_Ambassador_to_Nepal_Speaks_to_US_Embassy_after_Earthquake_Kathmandu_Nepal
+  Wagah Border Ceremony II, India: Pakistan Border (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-20-Wagah_Border_Ceremony_II_India_Pakistan_Border
+  Wagah Border Ceremony III, India: Pakistan Border (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-21-Wagah_Border_Ceremony_III_India_Pakistan_Border
+  Wagah Border Ceremony V, India: Pakistan Border (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_II_Religious_Music/Samuel_Corwin-23-Wagah_Border_Ceremony_V_India_Pakistan_Border
+  Wind Chimes in Palm Meadows, Bangalore (CC BY 4.0)
+    http://freemusicarchive.org/music/Samuel_Corwin/Selected_Field_Recordings_from_India_and_Nepal_Volume_III_Environments/Samuel_Corwin-05-Wind_Chimes_in_Palm_Meadows_Bangalore
+
+Sans Nom
+  Borders (CC BY 3.0)
+    http://freemusicarchive.org/music/Scans_Nom/Vol_I_Self_Obsessed_Cover/Sans_Nom_-_Vol_I_-_Self_Obsessed_-_01_Borders
+  Jolene (By Dolly Parton) (CC BY 3.0)
+    http://freemusicarchive.org/music/Scans_Nom/Vol_I_Self_Obsessed_Cover/Sans_Nom_-_Vol_I_-_Self_Obsessed_-_03_Jolene_By_Dolly_Parton
+  Self Obsessed (CC BY 3.0)
+    http://freemusicarchive.org/music/Scans_Nom/Vol_I_Self_Obsessed_Cover/Sans_Nom_-_Vol_I_-_Self_Obsessed_-_05_Self_Obsessed
+  Think Mcfly (CC BY 3.0)
+    http://freemusicarchive.org/music/Scans_Nom/Vol_I_Self_Obsessed_Cover/Sans_Nom_-_Vol_I_-_Self_Obsessed_-_02_Think_Mcfly
+  Tongue in Cheek (CC BY 3.0)
+    http://freemusicarchive.org/music/Scans_Nom/Vol_I_Self_Obsessed_Cover/Sans_Nom_-_Vol_I_-_Self_Obsessed_-_04_Tongue_in_Cheek
+
+Scott Holmes
+  Always The Last To Know (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/3_Always_The_Last_To_Know
+  Ascension (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/4_Ascension
+  Beyond Something Beautiful (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/10_Beyond_Something_Beautiful
+  Breathe New Life (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Breathe_New_Life
+  Breathe New Life ll (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Breathe_New_Life_ll
+  Chasing Shadows (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Chasing_Shadows_1700
+  Close To The Distance (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Close_To_The_Distance
+  Colossal Stillness (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Colossal_Stillness
+  Death Of An Orchid (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/9_Death_Of_An_Orchid
+  Feather (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/2_Feather
+  Levels Of Greatness (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/5_Levels_Of_Greatness
+  October (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/6_October
+  Origin l (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Origin_l
+  Origin ll (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Origin_ll
+  Reflections Across The Sky (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Reflections_Across_The_Sky
+  Remember The Archer (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Remember_The_Archer
+  Reminiscence (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Reminiscence
+  Signals (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/7_Signals
+  Uninvited (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Uninvited
+  Wash Away (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/Colossal_Stillness/Wash_Away
+  We Used To Paint Stars In The Sky (CC BY 4.0)
+    http://freemusicarchive.org/music/Scott_Holmes/We_Used_To_Paint_Stars_In_The_Sky/8_We_Used_To_Paint_Stars_In_The_Sky
+
+Secret Jane
+  Cider Bubbles (live) (CC BY 4.0)
+  Wakey Wakey (live) (CC BY 4.0)
+
+Seekers Who Are Lovers
+  Siempre-En-Mi-Mente (CC BY 4.0)
+
+Sergey Cheremisinov
+  Now You Are Here (CC BY 4.0)
+    http://freemusicarchive.org/music/Sergey_Cheremisinov/Northern_Citys_Secret/Sergey_Cheremisinov_-_Northern_Citys_Secret_-_09_Now_You_Are_Here
+
+Shad + Skratch Bastid
+  Outta My Head (CC BY 3.0)
+    http://freemusicarchive.org/music/Shad__Skratch_Bastid/none_given_1098/03_-_Shad__Skratch_Bastid_-_Outta_My_Head
+
+Sheikh Sayed El-Safti
+  Ala fi Sabil Allah (CC BY 4.0)
+
+Shimizu Itoko
+  Yasugi Bushi (CC BY 4.0)
+
+SHOMOMOSE
+  EPV_103_''r''_preview (CC BY 3.0)
+    http://freemusicarchive.org/music/SHOMOMOSE/2012060305717455/EPV_103_r_preview
+
+SK
+  SK - Beats - Let's get it (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-__Lets_get_it
+  SK - Beats - Positive Anthem (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-__Positive_Anthem
+  SK - Beats - Ready for action (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-__Ready_for_action
+  SK - Beats - Bottles after bottles (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-_Bottles_after_bottles
+  SK - Beats - Did it all for the money (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-_Did_it_all_for_the_money
+  SK - Beats - get to know you (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-_get_to_know_you
+  SK - Beats - Going into overtime (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-_Going_into_overtime
+  SK - Beats - Here I come (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-_Here_I_come
+  SK - Beats - Nightmares (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-_Nightmares
+  SK - Beats - The return of greatness (CC BY 4.0)
+    http://freemusicarchive.org/music/SK/20160923191558199/SK_-_Beats_-_The_return_of_greatness
+
+Slackwaves
+  QSSW2013.5.A (CC BY 4.0)
+  Slackwave 1 (CC BY 4.0)
+  Slackwave 11 (CC BY 4.0)
+  Slackwave 12 (CC BY 4.0)
+  Slackwave 13 (CC BY 4.0)
+  Slackwave 2 (CC BY 4.0)
+  Slackwave 5 (CC BY 4.0)
+  SW2013.3 (CC BY 4.0)
+
+Slob82
+  remains (CC BY 4.0)
+
+Social Studies
+  The Wapner (CC BY 4.0)
+
+spinningmerkaba
+  The Stars Look Different (Ziggy Stardust Mix) (CC BY 3.0)
+    http://freemusicarchive.org/music/spinningmerkaba/spinningmerkaba_-_Singles_1759/The_Stars_Look_Different_Ziggy_Stardust_Mix
+
+Squire Tuck
+  A Brief Interlude in a Mixed Up World (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/A_Brief_Interlude_in_a_Mixed_Up_World
+  A New Beginning (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/A_New_Beginning
+  Add Another Log to the Funeral Pyre (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Add_Another_Log_to_the_Funeral_Pyre
+  Coming Up for Air (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Coming_Up_for_Air
+  Fait Accompli (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Fait_Accompli
+  From the Dying Embers to the First Light of Day (First Cut) (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/From_the_Dying_Embers_to_the_First_Light_of_Day_First_Cut
+  Misty Mountain Rendezvous (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Misty_Mountain_Rendezvous
+  Mystery Blues (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Mystery_Blues
+  Old Fashioned Lullaby (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Old_Fashioned_Lullaby
+  Old Time Cowboys (the Last of a Dying Breed) (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Old_Time_Cowboys_the_Last_of_a_Dying_Breed
+  Small Song (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Small_Song_1252
+  Song of Hope in a World Without Care (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Song_of_Hope_in_a_World_Without_Care
+  Struck Down with Love (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Struck_Down_with_Love
+  Synth - Homage to John Carpenter (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Synth_-_Homage_to_John_Carpenter
+  The Days of Wonder (and the Rejoicing to Come)-1 (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/The_Days_of_Wonder_and_the_Rejoicing_to_Come-1
+  The Long Way Home (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/The_Long_Way_Home
+  The Thought of You (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/The_Thought_of_You
+  The Time is Now (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/The_Time_is_Now
+  This Bed Without You is a Lonely Place I Would Rather Not Be (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/This_Bed_Without_You_is_a_Lonely_Place_I_Would_Rather_Not_Be
+  Ukulele Blues (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Ukulele_Blues
+  Ukulele Rising (CC BY 4.0)
+    http://freemusicarchive.org/music/Squire_Tuck/2015021152908025/Ukulele_Rising
+
+staRpauSe
+  Hooky Hicky (CC BY 4.0)
+    http://freemusicarchive.org/music/Starpause/staRpauSe_singLes/Hooky_Hicky_bY_staRpauSe_1993
+
+Stephanie Trotter
+  VIII (CC BY 4.0)
+    http://freemusicarchive.org/music/Stephanie_Trotter/I-XVIII/Stephanie_Trotter_-_VIII_-_01_VIII_1816
+
+Stern/Guerra
+  untitled (CC BY 4.0)
+
+Steve Combs
+  Generica (Fourth Movement)/Sympathy For The D Average Girl (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Apostrophe/Steve_Combs_-_Apostrophe_-_06_Generica_Fourth_Movement-Sympathy_For_The_D_Average_Girl
+  News Breaks And Shortly After So Do I (The Pop Song) (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Apostrophe/Steve_Combs_-_Apostrophe_-_01_News_Breaks_And_Shortly_After_So_Do_I_The_Pop_Song
+  Requiem For An Elevator (56 Seconds) (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Apostrophe/Steve_Combs_-_Apostrophe_-_03_Requiem_For_An_Elevator_56_Seconds
+  Sell Me When I Die (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Apostrophe/Steve_Combs_-_Apostrophe_-_04_Sell_Me_When_I_Die
+  This Nice Girl Wants To Bleed Me Dry (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Apostrophe/Steve_Combs_-_Apostrophe_-_02_This_Nice_Girl_Wants_To_Bleed_Me_Dry
+  Venus in Furz (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Music_By_or_The_Empty_Art_of_Attribution/03_Venus_in_Furz
+  Water From Wine (And Other Lesser Miracles) (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Apostrophe/Steve_Combs_-_Apostrophe_-_05_Water_From_Wine_And_Other_Lesser_Miracles
+  XXX (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Music_By_or_The_Empty_Art_of_Attribution/01_XXX
+  Yes And (CC BY 4.0)
+    http://freemusicarchive.org/music/Steve_Combs/Music_By_or_The_Empty_Art_of_Attribution/02_Yes_And
+
+Steven Mon
+  New Happy Birthday (CC BY 3.0)
+    http://freemusicarchive.org/music/Steven_Mon/The_New_Birthday_Song_Contest/new_happy_birthday
+
+Sul Rebel
+  Rebel Blues (CC BY 4.0)
+
+Superhumanoids
+  Malta (Kisses Remix - FINAL MASTER) (CC BY 4.0)
+
+Sylvain Carton
+  III (CC BY 4.0)
+    http://freemusicarchive.org/music/Sylvain_Carton/I-XVIII/Sylvain_Carton_-_III_-_01_III_1313
+
+Tarred Brigade
+  We Three Kings (CC BY 4.0)
+
+Telepathic Teddy Bear
+  Emotion As Weapon (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_04_Emotion_As_Weapon
+  Every Time The Son Leaves (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_09_Every_Time_The_Son_Leaves
+  Leave It All (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_01_Leave_It_All
+  My Body's A Question (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_06_My_Bodys_A_Question
+  Old Is The New World (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_05_Old_Is_The_New_World
+  The Churches (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_03_The_Churches
+  The Music In My Headphones (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_02_The_Music_In_My_Headphones
+  The Stars That Left (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_07_The_Stars_That_Left
+  This Is Love (CC BY 4.0)
+    http://freemusicarchive.org/music/Telepathic_Teddy_Bear/Reactions/Telepathic_Teddy_Bear_-_Reactions_-_08_This_Is_Love
+
+Tentacles
+  2Much (Andy Spinelli & Alex Sánchez House Edit) (CC BY 4.0)
+    http://freemusicarchive.org/music/Tentacles/Dance/Tentacles_-_Dance_-_05_2Much_Andy_Spinelli__Alex_Sanchez_House_Edit
+  Bubbles (CC BY 4.0)
+    http://freemusicarchive.org/music/Tentacles/Dance/Tentacles_-_Dance_-_01_Bubbles
+  Dark (CC BY 4.0)
+    http://freemusicarchive.org/music/Tentacles/Dance/Tentacles_-_Dance_-_04_Dark
+  Disco Time (CC BY 4.0)
+    http://freemusicarchive.org/music/Tentacles/Dance/Tentacles_-_Dance_-_03_Disco_Time
+  Lavanda (We Are Not Dj's Alternative Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Tentacles/Dance/Tentacles_-_Dance_-_07_Lavanda_We_Are_Not_Djs_Alternative_Remix
+  Lavanda (We Are Not Dj's Nu Disco Remix) (CC BY 4.0)
+    http://freemusicarchive.org/music/Tentacles/Dance/Tentacles_-_Dance_-_06_Lavanda_We_Are_Not_Djs_Nu_Disco_Remix
+  Vitality (CC BY 4.0)
+    http://freemusicarchive.org/music/Tentacles/Dance/Tentacles_-_Dance_-_02_Vitality
+
+The Black Penguins
+  First Contact (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Penguins/everything_in_ones_and_zeros/The_Black_Penguins_-_everything_in_ones_and_zeros_-_01_First_Contact
+  I'm in Love with a CPU (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Penguins/everything_in_ones_and_zeros/The_Black_Penguins_-_everything_in_ones_and_zeros_-_03_Im_in_Love_with_a_CPU
+  Miles Copeland (The Program) (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Penguins/everything_in_ones_and_zeros/The_Black_Penguins_-_everything_in_ones_and_zeros_-_02_Miles_Copeland_The_Program
+  My Onion Router and DPR (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Penguins/everything_in_ones_and_zeros/The_Black_Penguins_-_everything_in_ones_and_zeros_-_05_My_Onion_Router_and_DPR
+  Radio Transmissions (ft. bIONIX) (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Penguins/everything_in_ones_and_zeros/Radio_Transmissions_ft_bIONIX
+  Shiny Satellites (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Penguins/everything_in_ones_and_zeros/The_Black_Penguins_-_everything_in_ones_and_zeros_-_07_Shiny_Satellites
+  SIGAD US-984XN (eroctech) (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Penguins/everything_in_ones_and_zeros/The_Black_Penguins_-_everything_in_ones_and_zeros_-_04_SIGAD_US-984XN_eroctech
+
+The Black Square (■)
+  Post-IDAHO (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Square_/Post-IDAHO/Post-IDAHO
+  Sonor Files I (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Square_/Sonor_Files_I/01_Sonor_Files_Ia
+  Timethodcast (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Black_Square_/Timethodcast/Timethodcast1
+
+The Cheese Mites
+  Amen (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Cheese_Mites/I_Can_Read_About_Any_Book_That_Someone_Gives_Me/Amen_1136
+  Funk You (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Cheese_Mites/I_Can_Read_About_Any_Book_That_Someone_Gives_Me/Funk_You
+  Quiet Loud Song (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Cheese_Mites/Calling_Doctor_Death/03_Quiet_Loud_Song
+  She's My All Night Penis Garage (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Cheese_Mites/Calling_Doctor_Death/04_Shes_My_All_Night_Penis_Garage
+
+The Crypts!
+  Ate A Pizza/Double New Vote (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_16_-_Ate_A_Pizzamp3
+  Black Panda (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_12_-_Black_Pandamp3
+  Butterchops (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_14_-_Butterchopsmp3
+  Civil Servant Cyborg/Danke (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_04_-_Civil_Servant_Cyborgmp3
+  First Time (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_06_-_First_Timemp3
+  Five 40 Derby (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_07_-_Five_40_Derbymp3_1158
+  Five 40 Derby/Slow Whistle (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_05_-_Five_40_Derbymp3
+  Garbage (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_08_-_Garbagemp3
+  Gerbilicious (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_02_-_Gerbiliciousmp3_1145
+  Gerbilicious/The Rectangle Pizza (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_18_-_Gerbiliciousmp3
+  Ghost Baby-Junky Magician/It's over (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_21_-_Ghost_Baby_Junky_Magicianmp3
+  Gila Monster Flop/Music History Lesson:The Sonics (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_09_-_Gila_Monster_Flopmp3
+  Invisible Friend (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_03_-_Invisible_Friendmp3
+  Leech (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_08_-_Leechmp3_1948
+  Luck That's Dumb (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_02_-_Luck_Thats_Dumbmp3
+  Luck That's Dumb/Happy Birthday Dave! (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_07_-_Luck_Thats_Dumbmp3
+  Marie Curie/Party microphone is hot (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_02_-_Marie_Curiemp3
+  Medusa's on the Loose/Thanks Matt and Claire (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_06_-_Medusas_on_the_Loosemp3
+  No Life After Crypts (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_04_-_No_Life_After_Cryptsmp3_1365
+  One Eyed Ghost (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_01_-_One_Eyed_Ghostmp3
+  One Eyed Ghost/This is gonna be a rough show (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_01_-_One_Eyed_Ghostmp3_1937
+  Psycho/Triple Threat (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_10_-_Psychomp3
+  Rat Mummies (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_10_-_Rat_Mummiesmp3
+  Raw (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_03_-_Rawmp3_1009
+  Rock Zombie (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_09_-_Rock_Zombiemp3
+  Rockin' Roman (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_13_-_Rockin_Romanmp3
+  Rockin' Roman (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_05_-_Rockin_Romanmp3_1810
+  Sea Monster (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_04_-_Sea_Monstermp3
+  Sea Monster (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_20_-_Sea_Monstermp3
+  Shrink Your Head (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_06_-_Shrink_Your_Headmp3_1742
+  Stronger Than Dirt/Liquor Break (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_15_-_Stronger_Titlemp3
+  Swamp Crawl (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_11_-_Swamp_Crawlmp3
+  Tarantula Cake (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_07_-_Tarantula_Cakemp3
+  Tarantula Cake (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_11_-_Tarantula_Cakemp3
+  Teenager (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_01_-_Teenagermp3_1210
+  Teenager/Who took Latin? (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_12_-_Teenagermp3
+  The Monster Mash/Ya Look Fantastic (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_19_-_The_Monster_Mashmp3
+  Thunderbird ESQ/M-Crypt is old (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_08_-_Thunderbird_ESQmp3
+  TMNT (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_10_-_TMNTmp3
+  Werebear (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Its_A_Gosh_Darn_Crypts_Party/The_Crypts_-_05_-_Werebearmp3
+  Werebear/Get close (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_03_-_Werebearmp3
+  Yeti-Bo-Betty (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/No_Life_After_Crypts_1347/The_Crypts_-_09_-_Yeti_Bo_Bettymp3
+  Yeti-Bo-Betty/Liquor Break #2 (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Crypts_1935/Live_in_Richmond_All_the_HitsAll_the_Misses/The_Crypts_-_17_-_Yeti_Bo_Bettymp3
+
+The Danimals
+  Super Psyched for Your Birthday (CC BY 3.0)
+    http://freemusicarchive.org/music/Danimals_Band/The_New_Birthday_Song_Contest/TheDanimalsBandSuperPsychedforYourBirthday_1971
+
+The KrestArians
+  God Rest Ye, Merry Gentlemen (CC BY 4.0)
+
+The Mugris
+  52 Hertz Whale (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Mugris/Superdog/The_Mugris_-_04_-_52_Hertz_Whale
+  Brazilian Calypso (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Mugris/Superdog/The_Mugris_-_07_-_Brazilian_Calypo
+  Dedicado A La Nave (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Mugris/Superdog/The_Mugris_-_05_-_Dedicado_A_La_Nave
+  El Gran Thiago A (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Mugris/Superdog/The_Mugris_-_02_-_El_Gran_Thiago_A
+  El Pago De Chile (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Mugris/Superdog/The_Mugris_-_06_-_El_Pago_De_Chile
+  Sao Paulo Trip (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Mugris/Superdog/The_Mugris_-_01_-_Sao_Paulo_Trip
+  Talcahuano Kosmiche Musik (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Mugris/Superdog/The_Mugris_-_03_-_Talcahuano_Kosmische_Musik
+
+The Nowhere Wood
+  Hidden Bannisters (CC BY 4.0)
+
+The Shining Path
+  Full Throttle Lover (Live) (CC BY 4.0)
+
+The String Machine
+  Darfur 645 (CC BY 4.0)
+  zero hour (CC BY 4.0)
+
+The Tleilaxu Music Machine
+  Amziguous (CC BY 4.0)
+  Bizzy (CC BY 4.0)
+
+The Travelling Mongoose
+  Amusements (CC BY 2.0)
+    http://freemusicarchive.org/music/The_Travelling_Mongoose/Amusements/Amusements
+
+The Zombie Dandies
+  Addicted (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Zombie_Dandies_EP/The_Zombie_Dandies_-_Zombie_Dandies_EP_-_02_Addicted
+  Boogeyman (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_12_Boogeyman
+  Brundlefly (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_11_Brundlefly
+  Careful! (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_10_Careful
+  Cassie Lace (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_09_Cassie_Lace
+  Dangerous Weirdo (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_07_Dangerous_Weirdo
+  Electric Girlfriend (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_05_Electric_Girlfriend
+  Fascination (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_06_Fascination
+  Game Boy Horror (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_08_Game_Boy_Horror
+  Girls&Whisky (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Zombie_Dandies_EP/The_Zombie_Dandies_-_Zombie_Dandies_EP_-_01_GirlsWhisky
+  Halloween Again (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Halloween_Again/The_Zombie_Dandies_-_01_-_Halloween_Again
+  Halloween Again (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_02_Halloween_Again
+  Killer Rabbit (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_03_Killer_Rabbit
+  KISS my Boots (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Zombie_Dandies_EP/The_Zombie_Dandies_-_Zombie_Dandies_EP_-_03_KISS_my_Boots
+  Little Monsters Intro (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_01_Little_Monsters_Intro
+  Living in Darkness (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_07_Living_in_Darkness
+  Lo-Fi Hero (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_03_Lo-Fi_Hero
+  Love Dream (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_02_Love_Dream
+  Lunacy (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_11_Lunacy
+  Mary (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_08_Mary
+  Nostalgia (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_04_Nostalgia
+  Now A Nuclear Animal Rules (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_10_Now_A_Nuclear_Animal_Rules
+  Now or Never (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_01_Now_or_Never
+  Red The Hunter (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_12_Red_The_Hunter
+  Regenerate My Dead Pet (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_06_Regenerate_My_Dead_Pet
+  The Friendly Monster Shop (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/The_Friendly_Monster_Shop/The_Zombie_Dandies_-_01_-_The_Friendly_Monster_Shop
+  The Friendly Monstershop (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_04_The_Friendly_Monstershop
+  The Werewolf Rock (CC BY 4.0)
+    http://freemusicarchive.org/music/The_Zombie_Dandies/Lo-Fi_Heroes/The_Zombie_Dandies_-_Lo-Fi_Heroes_-_13_The_Werewolf_Rock
+  Welcome To Zombie Coast (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_09_Welcome_To_Zombie_Coast
+  Zombie Dandies (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Zombie_Dandies_EP/The_Zombie_Dandies_-_Zombie_Dandies_EP_-_04_Zombie_Dandies
+  Zombie Mass Shooting (CC BY 4.0)
+    http://freemusicarchive.org/music/Zombie_Dandies/Dandys_Little_Monsters/The_Zombie_Dandies_-_Dandys_Little_Monsters_-_05_Zombie_Mass_Shooting
+
+Toby Summerfield
+  6 (CC BY 4.0)
+    http://freemusicarchive.org/music/Toby_Summerfield/2-10/Toby_Summerfield_-_6_-_01_6_1000
+
+Tonstartssbandht
+  5 FT DUBBIN (bass mix) (CC BY 4.0)
+  5 FT DUBBIN (vocal mix) (CC BY 4.0)
+  5FEET7 (no beat) (CC BY 4.0)
+
+Tracky - Pierlo - Jacques
+  Capt. Seagays (CC BY 4.0)
+
+Tracky Birthday
+  Pivoting On Salsa Key11 (CC BY 4.0)
+
+Tristan Perich
+  qsqsqsqsqqqqqqqqq (CC BY 4.0)
+
+Turku, Nomads of the Silk Road
+  -Agri Dagindan Uctum (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/02_-Agri_Dagindan_Uctum
+  -Ah, Bir Atas Ver (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/11_-Ah_Bir_Atas_Ver
+  -Aman Avci Vurma Mani (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/13_-Aman_Avci_Vurma_Mani
+  -Anadolu Kavagi (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/04_-Anadolu_Kavagi
+  -Bir Demet Yasemen (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/14_-Bir_Demet_Yasemen
+  -Drum Solo (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/09_-Drum_Solo
+  -Harman Dali (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/12_-Harman_Dali
+  -Macka Yollari (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/15_-Macka_Yollari
+  -Misket (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/06_-Misket
+  -Muhabet (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/10_-Muhabet
+  -Rampi Rampi (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/05_-Rampi_Rampi
+  -Saza Niye Glemedin (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/07_-Saza_Niye_Glemedin
+  -Shab Ayum (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Nomads_of_the_Silk_Road/07_-Shab_Ayum
+  -Sheydaii (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Nomads_of_the_Silk_Road/01_-Sheydaii
+  -Sut Ictim Dilim Yandi (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Nomads_of_the_Silk_Road/11_-Sut_Ictim_Dilim_Yandi
+  -Uskudara Gideriken (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/01_-Uskudara_Gideriken
+  -Yesilim (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/08_-Yesilim
+  Fidayda (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Nomads_of_the_Silk_Road/02_Fidayda
+  Mastoom Mastoom Asmar Asmar (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Alleys_of_Istanbul/Mastoom_Mastoom___Asmar_AsmarMP3
+  Variations On A Kurdish Theme (CC BY 4.0)
+    http://freemusicarchive.org/music/Turku_Nomads_of_the_Silk_Road/Nomads_of_the_Silk_Road/09_Variations_On_A_Kurdish_Theme
+
+Txistularis Hermanos Landaluce y Sr. Elola
+  Fandango Contradanza (CC BY 4.0)
+
+U Can Unlearn Guitar
+  i fucking hate myself, my life, and the universe (CC BY 4.0)
+  monkey never die (CC BY 4.0)
+  We are soup ingredients 2 (CC BY 4.0)
+
+Ukrainska Orchestra Pawla Humeniuka
+  Kozak-Trepak (CC BY 4.0)
+
+Uncle Milk
+  1 str8 m8 (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/9_1_str8_m8
+  Apex Chappelle (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/3_Apex_Chappelle
+  eat it with a fork (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/999_eat_it_with_a_fork
+  Finger Painting (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/5_Finger_Painting
+  Kalaarmari (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/99_Kalaarmari
+  On two hours sleep (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/2_On_two_hours_sleep1
+  patch ver. 1.2.4 __ nerf my love (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/7_patch_ver_124____nerf_my_love
+  poison ivy yard work (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/4_poison_ivy_yard_work
+  Ruggles (ft epsilon not) (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/1_Ruggles_ft_Epsilon_not
+  snow day (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/6_snow_day
+  Travelor _.sinh remix (CC BY 4.0)
+    http://freemusicarchive.org/music/Uncle_Milk/Route_9/8_Travelor__sinh_remix
+
+Unknown
+  Chung-Vô-Diệm, Pts. 1 and 2 (CC BY 4.0)
+
+Vanatei ft. Semi
+  B*tch You Ain't A Barbie (CC BY 3.0)
+    http://freemusicarchive.org/music/Vanatei_ft_Semi/FrostWire_Creative_Commons_Mixtape_2_Side_A/Vanatei__DisBishGotMoola__B_tch_You_Aint_A_Barbie__FrostClick_FrostWire_Mixtape_Vol_2_1796
+
+Vassily Primakov, piano
+  Felix Mendelssohn: Songs Without Words (CC BY 4.0)
+
+Vienna Ditto
+  A Happy Car Is a Stolen Car (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/5_A_Happy_Car_Is_a_Stolen_Car
+  A Wheel WIthin a Wheel (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/8_A_Wheel_WIthin_a_Wheel
+  Feeling Good (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/2_Feeling_Good
+  Hammer and a Nail (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/10_Hammer_and_a_Nail
+  Hold On (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/9_Hold_On
+  I Know His Blood (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/12_I_Know_His_Blood
+  Liar Liar Quietly (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/11_Liar_Liar_Quietly
+  Long Way Down (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/6_Long_Way_Down
+  Oh Josephine (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/4_Oh_Josephine
+  Pale Horse Rider (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/7_Pale_Horse_Rider
+  This Is Normal (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/1_This_Is_Normal
+  Wintertime (CC BY 4.0)
+    http://freemusicarchive.org/music/Vienna_Ditto/Circle/3_Wintertime
+
+Welcome Wizard
+  Acceptance (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Acceptance
+  Beef Dip (Whore Island) (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Milkone/Beef_Dip_Whore_Island
+  Crushing (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Crushing
+  Dislocation (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Milkone/Dislocation_1519
+  Divorced (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Divorced
+  Eunixtoetron (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Eunixtoetron
+  Flowder (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Flowder
+  Glass Hog (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Glass_Hog
+  Hash God (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Hash_God
+  Heart Failure (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Heart_Failure
+  Home (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Home
+  I'm Rune'd (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Im_Runed
+  Illiteracy (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Illiteracy
+  Image (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Image
+  Inside the Zithro Mountains (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Inside_the_Zithro_Mountains
+  Italy (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Italy
+  Jesus Will Rise Again (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Jesus_Will_Rise_Again
+  Jets for Baby (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Jets_for_Baby
+  Kitty Penis (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Kitty_Penis
+  Lil Pants (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Lil_Pants
+  Main Lobby (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Main_Lobby
+  MLU (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/MLU
+  Momma's Sex Life (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Mommas_Sex_Life
+  Movement 1: Speak Voice (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_1_Speak_Voice
+  Movement 2a: Materialism (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_2a_Materialism
+  Movement 2b: Minimalism (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_2b_Minimalism
+  Movement 3a: Vocal (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_3a_Vocal
+  Movement 3b: Click Vocal (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_3b_Click_Vocal
+  Movement 3c: Whirr Click, Humm Click (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_3c_Whirr_Click_Humm_Click
+  Movement 4: Clamour (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_4_Clamour
+  Movement 5a: Rust (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_5a_Rust
+  Movement 5b: Slow Fire (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_5b_Slow_Fire
+  Movement 5c: Drone (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_5c_Drone
+  Movement 6a: Space (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_6a_Space
+  Movement 6b: Earth (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_6b_Earth
+  Movement 6c: Spacemoon (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_6c_Spacemoon
+  Movement 7: Steal (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_7_Steal
+  Movement 8: Pigchant (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_8_Pigchant
+  Movement 9: Liberation (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Rust/Movement_9_Liberation
+  Nautical Fistula (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Nautical_Fistula
+  Not a Song, Yet (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Not_a_Song_Yet
+  Nuclear Winter (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Nuclear_Winter
+  Obgyn (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Obgyn
+  Oh Fever (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Oh_Fever
+  Openradio (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Openradio
+  Outer Space Goat (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Outer_Space_Goat
+  Patriots Fight-Dance Disco (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Milkone/Patriots_Fight-Dance_Disco
+  Piggly Wiggly (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Piggly_Wiggly
+  Pizza Remants (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Pizza_Remants
+  Possibly (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Possibly
+  Progeria (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Progeria
+  Schooled in Landlordary (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Schooled_in_Landlordary
+  Sheep Asleep (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Sheep_Asleep
+  Shipyard Paint Hole (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Milkone/Shipyard_Paint_Hole
+  ShitweDIED (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/ShitweDIED
+  Shy Teater (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Shy_Teater
+  Sir Me (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Sir_Me
+  Statute (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Statute
+  Study in the Superlative (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Jaw_and_Iron/Study_in_the_Superlative
+  Susan (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Susan
+  The Looking Tounge (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/The_Looking_Tounge
+  The Robe (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/The_Robe
+  The Summertime (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/The_Summertime
+  Transfer Sex (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Transfer_Sex
+  Twelve Diseases (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Twelve_Diseases
+  Ultra Jap Cat (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Awful_Retard_Smelly_Tiny/Ultra_Jap_Cat
+  Who Came in my Chair (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Lunachild/Who_Came_in_my_Chair
+  Whowhatzit (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/ObGyn/Whowhatzit
+  With Feet (CC BY 3.0)
+    http://freemusicarchive.org/music/Welcome_Wizard/Milkone/With_Feet
+
+White Visor
+  Dark Hearted (CC BY 4.0)
+    http://freemusicarchive.org/music/White_Visor/Dark_Hearted/White_Visor_-_Dark_Hearted
+  Earthquake (CC BY 4.0)
+    http://freemusicarchive.org/music/White_Visor/Earthquake/White_Visor_-_Earthquake
+
+Wiredrawn
+  Christmas Wish No. 3571 (CC BY 3.0)
+    http://freemusicarchive.org/music/Wiredrawn/En_attendant_Noel/02_-_Wiredrawn_-_Christmas_Wish_No_3571_CC-BY
+
+WORM RADIOPLAYS
+  gardensensibilities (CC BY 4.0)
+  poppenvlees (CC BY 4.0)
+
+xene
+  Happy Birthday New (CC BY 3.0)
+    http://freemusicarchive.org/music/xene/The_New_Birthday_Song_Contest/happybirthdaynew
+
+xxxmacarena
+  untitled (CC BY 4.0)
+
+Zainab Palvanova
+  Ofarin (CC BY 4.0)
+
+Ziro
+  Little Angle - By Ziro (CC BY 4.0)
+
+Последние Каникулы
+  Ох, ты безумная луна (CC BY 3.0)
+    http://freemusicarchive.org/music/_1456/______________/---------_--------_-_-------_-_03_-P-_--_--------_----2
+  Ромашка (CC BY 3.0)
+    http://freemusicarchive.org/music/_1456/______________/---------_--------_-_-------_-_02_-------2
+  Чёрная (CC BY 3.0)
+    http://freemusicarchive.org/music/_1456/______________/---------_--------_-_-------_-_01_------1
+
+смерть в летнюю полночь
+  где же твои крылья, Чайка (CC BY 4.0)
+    http://freemusicarchive.org/music/Death_In_The_Summer_Midnight/_____1271/Smert_V_Letnjuju_Noch_-_Gde_Zhe_Tvoi_Krylja_Chajka_-_03_-_Gde_Zhe_Tvoi_Krylja
+  когда же это было, Чайка (CC BY 4.0)
+    http://freemusicarchive.org/music/Death_In_The_Summer_Midnight/_____1271/Smert_V_Letnjuju_Noch_-_Gde_Zhe_Tvoi_Krylja_Chajka_-_01_-_Kogda_Zhe_Eto_Bylo
+  мы могли бы не падать в темноту, Чайка (Bonus) (CC BY 4.0)
+    http://freemusicarchive.org/music/Death_In_The_Summer_Midnight/_____1271/Smert_V_Letnjuju_Noch_-_Gde_Zhe_Tvoi_Krylja_Chajka_-_07_-_My_Mogli_By_Ne_Padat_V_Temnotu
+  отчего твоя душа болит, Чайка (CC BY 4.0)
+    http://freemusicarchive.org/music/Death_In_The_Summer_Midnight/_____1271/Smert_V_Letnjuju_Noch_-_Gde_Zhe_Tvoi_Krylja_Chajka_-_05_-_Ottchego_Tvoja_Dusha_Bolit
+  по ком стучит твоё сердце, Чайка (CC BY 4.0)
+    http://freemusicarchive.org/music/Death_In_The_Summer_Midnight/_____1271/Smert_V_Letnjuju_Noch_-_Gde_Zhe_Tvoi_Krylja_Chajka_-_02_-_Po_Kom_Stuchit_Tvoe_Serdce
+  почему наши пути разошлись, Чайка (CC BY 4.0)
+    http://freemusicarchive.org/music/Death_In_The_Summer_Midnight/_____1271/Smert_V_Letnjuju_Noch_-_Gde_Zhe_Tvoi_Krylja_Chajka_-_06_-_Pochemu_Nashi_Puti_Razoshlis
+  что в темноте твоих глаз, Чайка (CC BY 4.0)
+    http://freemusicarchive.org/music/Death_In_The_Summer_Midnight/_____1271/Smert_V_Letnjuju_Noch_-_Gde_Zhe_Tvoi_Krylja_Chajka_-_04_-_Cho_V_Temnote_Tvoih_Glaz
+
+Чокнутый Пропеллер
+  Terve Teille! (CC BY 4.0)
+    http://freemusicarchive.org/music/Mad_Screw/Terve_Teille/Choknuty_Propeller_-_Terve_Teille

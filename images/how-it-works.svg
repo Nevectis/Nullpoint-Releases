@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" role="img" aria-labelledby="t d">
+  <title id="t">How Nullpoint works</title>
+  <desc id="d">Nullpoint takes a loopback copy of what the speakers play, aligns it with the microphone, removes the echo, applies optional voice processing and sends the result through a virtual cable to the voice app.</desc>
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4d9bff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#4d9bff" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#4d9bff"/>
+    </marker>
+    <marker id="arrow-steel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#8fa8cf"/>
+    </marker>
+    <style>
+      text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .title { font-size: 16px; font-weight: 600; fill: #eef3fc; }
+      .sub { font-size: 13px; fill: #8696b2; }
+      .label { font-size: 13px; fill: #b4c0d6; }
+      .node { fill: #111a2b; stroke: rgba(160, 185, 225, 0.24); stroke-width: 1; }
+      .badge { fill: rgba(77, 155, 255, 0.16); }
+      .icon { fill: none; stroke: #4d9bff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+      .flow { fill: none; stroke: #4d9bff; stroke-width: 2; }
+      .echo { fill: none; stroke: #8fa8cf; stroke-width: 1.6; stroke-dasharray: 5 5; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1039" height="339" rx="24" fill="#070b14" stroke="rgba(160, 185, 225, 0.16)"/>
+  <ellipse cx="516" cy="170" rx="330" ry="190" fill="url(#glow)"/>
+
+  <rect x="288" y="28" width="456" height="284" rx="22" fill="rgba(77, 155, 255, 0.05)" stroke="rgba(77, 155, 255, 0.55)" stroke-width="1.5"/>
+  <circle cx="586" cy="86" r="15" fill="none" stroke="#4d9bff" stroke-width="5"/>
+  <circle cx="586" cy="86" r="5" fill="#dbe6f7"/>
+  <text x="614" y="94" style="font-size: 23px; font-weight: 600; fill: #eef3fc; letter-spacing: 0.2px;">Nullpoint</text>
+
+  <rect class="node" x="24" y="48" width="200" height="76" rx="14"/>
+  <rect class="badge" x="38" y="68" width="36" height="36" rx="10"/>
+  <g class="icon" transform="translate(46 76)">
+    <path d="M2 7h3.5L10 3v14l-4.5-4H2z"/>
+    <path d="M13.5 7a4 4 0 0 1 0 6"/>
+    <path d="M16 4.5a7.5 7.5 0 0 1 0 11"/>
+  </g>
+  <text class="title" x="88" y="83">Speakers</text>
+  <text class="sub" x="88" y="104">what you hear</text>
+
+  <rect class="node" x="24" y="216" width="200" height="76" rx="14"/>
+  <rect class="badge" x="38" y="236" width="36" height="36" rx="10"/>
+  <g class="icon" transform="translate(46 244)">
+    <rect x="7" y="1.5" width="6" height="10.5" rx="3"/>
+    <path d="M3.5 9.5a6.5 6.5 0 0 0 13 0"/>
+    <path d="M10 16v3"/>
+  </g>
+  <text class="title" x="88" y="251">Microphone</text>
+  <text class="sub" x="88" y="272">your voice + echo</text>
+
+  <rect class="node" x="808" y="48" width="208" height="76" rx="14"/>
+  <rect class="badge" x="822" y="68" width="36" height="36" rx="10"/>
+  <g class="icon" transform="translate(830 76)">
+    <path d="M3 3.5h14a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H8l-4 3.5v-3.5H3A1.5 1.5 0 0 1 1.5 13V5A1.5 1.5 0 0 1 3 3.5z"/>
+  </g>
+  <text class="title" x="872" y="83">Voice app</text>
+  <text class="sub" x="872" y="104">Discord, Zoom, Teams</text>
+
+  <rect class="node" x="808" y="216" width="208" height="76" rx="14"/>
+  <rect class="badge" x="822" y="236" width="36" height="36" rx="10"/>
+  <g class="icon" transform="translate(830 244)">
+    <rect x="1.5" y="6.5" width="5" height="7" rx="1.5"/>
+    <rect x="13.5" y="6.5" width="5" height="7" rx="1.5"/>
+    <path d="M6.5 10h7"/>
+  </g>
+  <text class="title" x="872" y="251">Virtual cable</text>
+  <text class="sub" x="872" y="272">VB-CABLE, BlackHole</text>
+
+  <rect x="308" y="54" width="208" height="64" rx="12" fill="#111a2b" stroke="rgba(77, 155, 255, 0.35)"/>
+  <text class="title" x="412" y="81" text-anchor="middle">Align</text>
+  <text class="sub" x="412" y="102" text-anchor="middle">delay and clock drift</text>
+
+  <rect x="308" y="216" width="208" height="76" rx="14" fill="#14284a" stroke="#4d9bff" stroke-width="1.5"/>
+  <text class="title" x="412" y="250" text-anchor="middle">Remove echo</text>
+  <text class="sub" x="412" y="271" text-anchor="middle" style="fill: #9db4d8;">canceller + suppressor</text>
+
+  <rect x="536" y="216" width="188" height="76" rx="14" fill="#111a2b" stroke="rgba(77, 155, 255, 0.35)"/>
+  <text class="title" x="630" y="250" text-anchor="middle">Voice processing</text>
+  <text class="sub" x="630" y="271" text-anchor="middle">optional, off by default</text>
+
+  <path class="echo" d="M124 124V212" marker-end="url(#arrow-steel)"/>
+  <text class="label" x="136" y="173">echo in the room</text>
+
+  <path class="flow" d="M224 86H306" marker-end="url(#arrow)"/>
+  <text class="label" x="256" y="76" text-anchor="middle">loopback</text>
+
+  <path class="flow" d="M224 254H306" marker-end="url(#arrow)"/>
+  <text class="label" x="256" y="244" text-anchor="middle">raw mic</text>
+
+  <path class="flow" d="M412 118V214" marker-end="url(#arrow)"/>
+  <text class="label" x="424" y="171">reference</text>
+
+  <path class="flow" d="M516 254H534" marker-end="url(#arrow)"/>
+
+  <path class="flow" d="M724 254H806" marker-end="url(#arrow)"/>
+  <text class="label" x="776" y="244" text-anchor="middle">clean</text>
+
+  <path class="flow" d="M912 216V126" marker-end="url(#arrow)"/>
+  <text class="label" x="900" y="175" text-anchor="end">microphone</text>
+</svg>
