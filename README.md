@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Use your speakers in calls without the other side hearing them.</b><br>
-  For Windows 10 and 11, and macOS 14.2 or newer.
+  For Windows 10 and 11, and Macs with Apple Silicon and macOS 14.2 or newer.
 </p>
 
 <p align="center">
@@ -37,7 +37,7 @@ It works with the help of a **virtual cable**, a small extra program that acts a
 
 ### macOS
 
-1. Download the DMG from the [latest release](https://github.com/Nevectis/Nullpoint-Releases/releases/latest): **aarch64** for Macs with Apple Silicon (M1 or newer), **x64** for Macs with Intel.
+1. Download the DMG from the [latest release](https://github.com/Nevectis/Nullpoint-Releases/releases/latest). Your Mac needs Apple Silicon (M1 or newer): Nullpoint doesn't run on Intel Macs.
 2. Open it, drag Nullpoint into **Applications** and start it from there.
 3. Follow the setup. It helps you install the virtual cable BlackHole (free), which needs your password and a restart.
 4. Allow the microphone and system audio recording when macOS asks. Nullpoint needs both: one is your voice, the other is the sound it removes.
