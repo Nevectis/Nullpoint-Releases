@@ -90,4 +90,4 @@ Your sound is processed on your computer. Nullpoint never uploads or saves it, a
 
 ## Licence
 
-[MIT](LICENSE) © 2026 Niels Schroeder. The licences of the open-source work inside Nullpoint are installed with it. [These recordings](echo-network-credits.txt) helped to train the echo removal: thank you to everyone who shared them.
+© 2026 Niels Schroeder. Nullpoint is free to use, privately and at work, and you may share the unmodified installer for free. You may not sell or modify it: [the licence](LICENSE) has the details. The open-source work inside Nullpoint and the speech model keep their own licences, and the notices are installed with it. [These recordings](echo-network-credits.txt) helped to train the echo removal: thank you to everyone who shared them.

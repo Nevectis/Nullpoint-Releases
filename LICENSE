@@ -1,21 +1,46 @@
-MIT License
+Nullpoint Freeware Licence
 
-Copyright (c) 2026 Niels Schroeder
+Copyright © 2026 Niels Schroeder
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+By installing or using Nullpoint, you accept this licence. It also covers the
+updates you get for Nullpoint.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. What you may do
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+You may install and use Nullpoint free of charge, privately and at work, on as
+many computers as you like. You may share the installer with others, as long as
+you leave it unmodified and ask for nothing in return.
+
+2. What you may not do
+
+You may not sell Nullpoint, rent it out or charge for it in any other way. You
+may not modify it, or decompile, disassemble or otherwise reverse engineer it.
+These limits don't apply where the law, or the licence of a component inside
+Nullpoint, gives you the right to do so.
+
+The source code isn't part of this licence. All rights not granted here stay
+with Niels Schroeder.
+
+3. Work by others
+
+Nullpoint contains open-source libraries and other work by third parties, and
+it can download a speech model. All of these keep their own licences. This
+licence covers only Nullpoint's own part. It doesn't restrict any right those
+licences give you, and where they differ from this one, they apply to the work
+they cover. The notices are installed with Nullpoint, in
+THIRD-PARTY-NOTICES.txt and in the folder transcribe/licenses.
+
+4. No warranty
+
+Nullpoint is free, and you get it as it is. There is no promise that it is free
+of defects, suits a particular purpose, runs without interruption or will get
+updates or support. Your rights remain if a defect was concealed in bad faith
+or a quality was expressly guaranteed.
+
+5. Liability
+
+Niels Schroeder is liable without limit for intent and gross negligence, for
+injury to life, body or health, and wherever the law doesn't allow a limit.
+Otherwise, liability covers only the breach of a duty that is essential for
+using Nullpoint, and only the damage that is typical and foreseeable. Any other
+liability is excluded.
