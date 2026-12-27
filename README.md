@@ -5,7 +5,7 @@
 <h1 align="center">Nullpoint</h1>
 
 <p align="center">
-  <b>One quiet hub for your desktop audio.</b><br>
+  <b>One hub for your desktop audio.</b><br>
   Type with your voice, use speakers in calls without echo, mix and equalise each app, and shape how you sound — all on your computer.
 </p>
 
@@ -41,7 +41,7 @@
 
 ---
 
-Four audio tools in one app that lives in your tray or menu bar:
+Four audio tools in one app, built in Rust for fast, efficient performance in your tray or menu bar:
 
 | | What it does |
 |---|---|
@@ -171,4 +171,4 @@ Everything runs on your computer. Nullpoint never uploads or saves audio, keeps 
 
 © 2026 Niels Schroeder. Freeware for personal and commercial use; you may share the unmodified installer for free, but not sell or modify it ([full licence](LICENSE)). Third-party components and speech models keep their own licences; component notices are installed with the app. [Recordings that helped train echo removal](echo-network-credits.txt).
 
-If Nullpoint saves your desk from headsets, you can optionally support its development on [Ko-fi](https://ko-fi.com/nevectis).
+Nullpoint is free. If it solved a problem for you, a contribution on [Ko-fi](https://ko-fi.com/nevectis) helps keep it going.
