@@ -48,7 +48,7 @@ Four audio tools in one app, built in Rust for fast, efficient performance in yo
 | **Dictation** | Hold a shortcut, speak, and text appears at your cursor. Offline, in 14 languages. |
 | **Echo removal** | Use speakers in Discord, Zoom or Teams without anyone hearing themselves, your game or your music. |
 | **App mixer & equaliser** | Set volume, mute, output and tone for each app on Windows and macOS. |
-| **Voice shaping** | Optional low-cut, noise suppression, expander, parametric equaliser and gain. |
+| **Voice shaping** | Optional low-cut, noise suppression, expander, dynamic equaliser, gain and peak limiter. |
 
 ## Dictation
 
@@ -104,14 +104,15 @@ Optional microphone processing after echo removal — never affects cancellation
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/voice.png">
-    <img src="images/voice-light.png" width="820" alt="Nullpoint's Voice screen: optional processing chain from low-cut to gain, with the 5-band parametric equaliser open over a live spectrum">
+    <img src="images/voice-light.png" width="820" alt="Nullpoint's Voice screen with the equaliser open over a live spectrum">
   </picture>
 </p>
 
 - **Low-cut filter** removes desk rumble and hum.
 - **Noise suppression** lowers steady background noise with RNNoise, or NVIDIA RTX on supported Windows PCs (NVIDIA Audio Effects runtime installed separately).
 - **Expander** quiets room noise between words.
-- **Equaliser & gain** give up to 10 parametric bands over a live spectrum plus output gain.
+- **Equaliser** gives up to 10 bands over a live spectrum. Peaks and shelves can stay fixed or move dynamically, for example to soften sharp “s” sounds. High cuts roll off the treble.
+- **Gain & peak limiter** set the level apps receive and hold it below a ceiling.
 
 ## Install
 
