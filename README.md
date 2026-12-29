@@ -133,7 +133,7 @@ To send clean voice into voice apps, Nullpoint uses a free **virtual audio cable
 
 ### Set up your voice app
 
-In your voice app's audio settings (**Devices** has checklists for Discord, Zoom and Wave Link):
+In your voice app's audio settings (**Devices** has checklists for Discord, Zoom and microphone software):
 
 | Setting | Windows | Mac |
 |---|---|---|
@@ -157,6 +157,8 @@ Closing the window leaves Nullpoint in your tray or menu bar; **Quit** in its me
 Nullpoint notifies you when a signed update is ready; **Settings → Updates** can switch to automatic updates between calls or off.
 
 ## Help
+
+Found a problem? **Settings → About → Report a problem** opens the [issues page](https://github.com/Nevectis/Nullpoint-Releases/issues).
 
 - **Nobody hears you.** Check your voice app uses the virtual cable as its microphone and Nullpoint is on and unmuted.
 - **Others still hear your speakers.** Check under **Devices** that Nullpoint listens to the speakers you actually hear.
