@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>One hub for your desktop audio.</b><br>
-  Type with your voice, use speakers in calls without echo, mix and equalise each app, and shape how you sound — all on your computer.
+  Type with your voice, use speakers in calls with custom state-of-the-art echo cancellation, mix and equalise each app, and shape how you sound — all on your computer.
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 
 <p align="center">
   <a href="#dictation">Dictation</a> ·
-  <a href="#echo-removal">Echo removal</a> ·
+  <a href="#custom-state-of-the-art-echo-cancellation">Echo cancellation</a> ·
   <a href="#app-mixer-and-equaliser">App mixer</a> ·
   <a href="#voice-shaping">Voice</a> ·
   <a href="#install">Install</a> ·
@@ -46,7 +46,7 @@ Four audio tools in one app, built in Rust for fast, efficient performance in yo
 | | What it does |
 |---|---|
 | **Dictation** | Hold a shortcut, speak, and text appears at your cursor. Offline, in 14 languages. |
-| **Echo removal** | Use speakers in Discord, Zoom or Teams without anyone hearing themselves, your game or your music. |
+| **Echo cancellation** | Our own state-of-the-art engine: use speakers in Discord, Zoom or Teams without anyone hearing themselves, your game or your music. |
 | **App mixer & equaliser** | Set volume, mute, output and tone for each app on Windows and macOS. |
 | **Voice shaping** | Optional low-cut, noise suppression, expander, dynamic equaliser, gain and peak limiter. |
 
@@ -68,9 +68,9 @@ Type with your voice in almost any app — no cloud, account or subscription. Tu
 
 <sub>Languages: Arabic, Dutch, English, French, German, Greek, Italian, Japanese, Korean, Mandarin Chinese, Polish, Portuguese, Spanish and Vietnamese.</sub>
 
-## Echo removal
+## Custom state-of-the-art echo cancellation
 
-Use speakers in calls without an echo. Nullpoint subtracts what your speakers play from your microphone in real time.
+Put the headset away and use your speakers in calls. We built our own echo cancellation for Nullpoint: it takes what your speakers play out of your microphone in real time, before your voice app hears it.
 
 <p align="center">
   <picture>
@@ -79,8 +79,11 @@ Use speakers in calls without an echo. Nullpoint subtracts what your speakers pl
   </picture>
 </p>
 
-- **Low latency, natural voice.** The default engine adds **5 ms** (about **24 ms** end-to-end on our Windows test PC; varies by app on Mac). Remembers your room between calls and passes your mic through untouched when speakers are silent or on headphones.
-- **Microphone on demand.** Stays closed until an app listens or you dictate, so your mic indicator shows only while in use.
+- **Three stages, one engine.** A fast adaptive filter subtracts the echo, a second stage keeps learning how your room sounds, and a neural network we trained ourselves clears up most of what is left.
+- **Made for talking over your speakers.** The network is trained to tell your voice from the echo, so you can speak while a caller, game or song plays.
+- **On your computer.** It runs on your processor, with no cloud and no special graphics card.
+- **Low latency, natural voice.** With a 48 kHz microphone, the usual kind, the default engine adds **5 ms** (about **24 ms** end-to-end on our Windows test PC; varies by app on Mac). Remembers your room between calls and passes your mic through untouched when speakers are silent or on headphones.
+- **Microphone on demand.** Stays closed until an app listens, you dictate or you record yourself, so your mic indicator shows only while in use.
 
 ## App mixer and equaliser
 
