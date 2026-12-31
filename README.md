@@ -97,7 +97,7 @@ Every app that makes sound, in one list — on Windows and macOS.
 </p>
 
 - **Volume, mute and output.** Set levels, mute or route apps, with moving bars showing what plays now. Choices stay remembered across restarts and updates. Apps that choose their own output (such as Discord) are marked.
-- **Per-app equaliser.** Seven presets (**Voice clarity**, **Bass boost**, **Warm**, **Pop**, **Rock**, **Concert hall**, **Late night**) or a custom curve. Presets change tone without boosting loudness, and **Compare** plays the original. *(Windows needs a spare playback device below the list.)*
+- **Per-app equaliser.** Seven presets (**Voice clarity**, **Bass boost**, **Warm**, **Pop**, **Rock**, **Concert hall**, **Late night**) or a custom curve. Presets change tone without boosting loudness, and **Compare** plays the original. Each output keeps its own, so your headphones never play the curve you chose for your speakers. *(Windows needs a spare playback device below the list.)*
 - **Unified Mac volume keys.** Volume keys adjust every active output together while keeping their balance. *On Mac, adjusted apps play about 0.08 s later with macOS's purple recording dot; apps using your mic keep their own volume.*
 
 ## Voice shaping
